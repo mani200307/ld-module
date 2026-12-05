@@ -1,0 +1,121 @@
+[
+  {
+    "criteria": [
+      {
+        "name": "correctness",
+        "weight": 0.6
+      },
+      {
+        "name": "explanation",
+        "weight": 0.4
+      }
+    ],
+    "family": "backend",
+    "hands_on_task": "Complete a backend implementation and explain trade-offs",
+    "pass_threshold": 0.7,
+    "reviewer_role": "SME assessor",
+    "version": "v1"
+  },
+  {
+    "criteria": [
+      {
+        "name": "correctness",
+        "weight": 0.6
+      },
+      {
+        "name": "explanation",
+        "weight": 0.4
+      }
+    ],
+    "family": "cloud",
+    "hands_on_task": "Complete a cloud implementation and explain trade-offs",
+    "pass_threshold": 0.7,
+    "reviewer_role": "SME assessor",
+    "version": "v1"
+  },
+  {
+    "criteria": [
+      {
+        "name": "correctness",
+        "weight": 0.6
+      },
+      {
+        "name": "explanation",
+        "weight": 0.4
+      }
+    ],
+    "family": "communication",
+    "hands_on_task": "Complete a communication implementation and explain trade-offs",
+    "pass_threshold": 0.7,
+    "reviewer_role": "SME assessor",
+    "version": "v1"
+  },
+  {
+    "criteria": [
+      {
+        "name": "correctness",
+        "weight": 0.6
+      },
+      {
+        "name": "explanation",
+        "weight": 0.4
+      }
+    ],
+    "family": "data",
+    "hands_on_task": "Complete a data implementation and explain trade-offs",
+    "pass_threshold": 0.7,
+    "reviewer_role": "SME assessor",
+    "version": "v1"
+  },
+  {
+    "criteria": [
+      {
+        "name": "correctness",
+        "weight": 0.6
+      },
+      {
+        "name": "explanation",
+        "weight": 0.4
+      }
+    ],
+    "family": "leadership",
+    "hands_on_task": "Complete a leadership implementation and explain trade-offs",
+    "pass_threshold": 0.7,
+    "reviewer_role": "SME assessor",
+    "version": "v1"
+  },
+  {
+    "criteria": [
+      {
+        "name": "correctness",
+        "weight": 0.6
+      },
+      {
+        "name": "explanation",
+        "weight": 0.4
+      }
+    ],
+    "family": "streaming",
+    "hands_on_task": "Complete a streaming implementation and explain trade-offs",
+    "pass_threshold": 0.7,
+    "reviewer_role": "SME assessor",
+    "version": "v1"
+  },
+  {
+    "criteria": [
+      {
+        "name": "correctness",
+        "weight": 0.6
+      },
+      {
+        "name": "explanation",
+        "weight": 0.4
+      }
+    ],
+    "family": "testing",
+    "hands_on_task": "Complete a testing implementation and explain trade-offs",
+    "pass_threshold": 0.7,
+    "reviewer_role": "SME assessor",
+    "version": "v1"
+  }
+]

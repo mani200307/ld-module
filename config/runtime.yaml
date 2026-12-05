@@ -1,0 +1,16 @@
+schema_version: "1.0.0"
+paths:
+  raw: data/raw
+  bronze: data/bronze
+  staging: data/staging
+  silver: data/silver
+  olap: data/olap/ldpipe.duckdb
+  oltp: data/oltp/ldpipe.sqlite
+  vector: data/vector/chroma
+retry:
+  max_attempts: 3
+  base_delay_seconds: 0.25
+  retryable_errors: [TimeoutError, ConnectionError, sqlite_busy]
+quality:
+  schema_version: "1.0.0"
+  fallback_weekly_hours: 6.0

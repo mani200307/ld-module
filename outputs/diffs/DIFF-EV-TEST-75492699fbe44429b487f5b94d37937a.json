@@ -1,0 +1,22 @@
+{
+  "capacity_after": 1.5,
+  "capacity_before": 6.0,
+  "changes": [],
+  "content_hash": "fac115b335d1c3ce885198a6a8406defbc31622173638aebc624d6199291e830",
+  "diff_id": "DIFF-EV-TEST-75492699fbe44429b487f5b94d37937a",
+  "employee_id": "EMP-1001",
+  "event_id": "EV-TEST-75492699fbe44429b487f5b94d37937a",
+  "from_version": 9,
+  "latency_ms": 1.008,
+  "modules_deferred": [],
+  "plan_id": "PLAN-EMP-1001-v10",
+  "status": "DRAFT",
+  "to_version": 10,
+  "versions": {
+    "dataset_hash": "87e2c0f42793c1a96c88e62a9bb0fd7c4186ebade646a9355b7218fe380aa2f9",
+    "feature_version": "features-v1",
+    "registry_version": "1.0.0",
+    "rules_version": "gate-v1",
+    "scoring_version": "rules-v1"
+  }
+}

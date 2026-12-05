@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/bronze/
+data/staging/
+data/silver/
+data/olap/*.duckdb
+data/oltp/*.sqlite
+data/vector/chroma/

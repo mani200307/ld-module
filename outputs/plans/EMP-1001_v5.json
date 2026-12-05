@@ -1,0 +1,624 @@
+{
+  "as_of": "2026-12-14",
+  "content_hash": "8511ed7874c9f3a1e9d61461bb99f8a833605bafe301e5af042896ddda353d9d",
+  "deferred_modules": [],
+  "employee_id": "EMP-1001",
+  "features": {
+    "capacity_ratio": 6.0,
+    "high_load_weeks": 0.0,
+    "improvement_severity": 0.6,
+    "interview_strength": 3.5,
+    "jd_semantic_similarity": 0.008591222857137483,
+    "jd_skill_coverage": 0.5,
+    "load_factor": 0.0,
+    "prerequisite_depth": 0.0,
+    "promotion_readiness_gap": 0.0,
+    "ramp_urgency": 0.0,
+    "stack_delta": 0.0,
+    "unsaid_responsibility_delta": 0.0,
+    "weekly_available_hours": 6.0
+  },
+  "gaps": [
+    "Testing",
+    "System Design",
+    "Communication"
+  ],
+  "journey": "onboarding",
+  "modules": [
+    {
+      "added_prerequisite": false,
+      "duration_hours": 6.0,
+      "end_date": "2026-12-14",
+      "module_id": "M05",
+      "ordinal": 1,
+      "prerequisite_ids": [],
+      "priority": 2.0,
+      "rubric": {
+        "checkpoint_date": "2026-12-15",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a testing implementation and explain trade-offs in Testing Practice 05",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M05",
+        "version": "v1"
+      },
+      "start_date": "2026-12-14",
+      "title": "Testing Practice 05",
+      "why": "Selected for Testing; gap_weight=2, relevance=1.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 2.0,
+      "end_date": "2026-12-21",
+      "module_id": "M01",
+      "ordinal": 2,
+      "prerequisite_ids": [],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2026-12-22",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a backend implementation and explain trade-offs in Backend Practice 01",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M01",
+        "version": "v1"
+      },
+      "start_date": "2026-12-21",
+      "title": "Backend Practice 01",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 4.0,
+      "end_date": "2026-12-21",
+      "module_id": "M03",
+      "ordinal": 3,
+      "prerequisite_ids": [],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2026-12-22",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a data implementation and explain trade-offs in Data Practice 03",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M03",
+        "version": "v1"
+      },
+      "start_date": "2026-12-21",
+      "title": "Data Practice 03",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 5.0,
+      "end_date": "2026-12-28",
+      "module_id": "M04",
+      "ordinal": 4,
+      "prerequisite_ids": [],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2026-12-29",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a streaming implementation and explain trade-offs in Streaming Practice 04",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M04",
+        "version": "v1"
+      },
+      "start_date": "2026-12-28",
+      "title": "Streaming Practice 04",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 3.0,
+      "end_date": "2027-01-11",
+      "module_id": "M07",
+      "ordinal": 5,
+      "prerequisite_ids": [],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2027-01-12",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a communication implementation and explain trade-offs in Communication Practice 07",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M07",
+        "version": "v1"
+      },
+      "start_date": "2026-12-29",
+      "title": "Communication Practice 07",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 4.0,
+      "end_date": "2027-02-01",
+      "module_id": "M08",
+      "ordinal": 6,
+      "prerequisite_ids": [
+        "M01"
+      ],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2027-02-02",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a backend implementation and explain trade-offs in Backend Practice 08",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M08",
+        "version": "v1"
+      },
+      "start_date": "2027-01-12",
+      "title": "Backend Practice 08",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": false,
+      "duration_hours": 6.0,
+      "end_date": "2027-03-01",
+      "module_id": "M15",
+      "ordinal": 7,
+      "prerequisite_ids": [
+        "M08"
+      ],
+      "priority": 2.0,
+      "rubric": {
+        "checkpoint_date": "2027-03-02",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a backend implementation and explain trade-offs in Backend Practice 15",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M15",
+        "version": "v1"
+      },
+      "start_date": "2027-02-02",
+      "title": "Backend Practice 15",
+      "why": "Selected for System Design; gap_weight=2, relevance=1.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 6.0,
+      "end_date": "2027-03-29",
+      "module_id": "M10",
+      "ordinal": 8,
+      "prerequisite_ids": [
+        "M03"
+      ],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2027-03-30",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a data implementation and explain trade-offs in Data Practice 10",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M10",
+        "version": "v1"
+      },
+      "start_date": "2027-03-02",
+      "title": "Data Practice 10",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": false,
+      "duration_hours": 3.0,
+      "end_date": "2027-04-12",
+      "module_id": "M17",
+      "ordinal": 9,
+      "prerequisite_ids": [
+        "M10"
+      ],
+      "priority": 2.0,
+      "rubric": {
+        "checkpoint_date": "2027-04-13",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a data implementation and explain trade-offs in Data Practice 17",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M17",
+        "version": "v1"
+      },
+      "start_date": "2027-03-30",
+      "title": "Data Practice 17",
+      "why": "Selected for Communication; gap_weight=2, relevance=1.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 2.0,
+      "end_date": "2027-04-26",
+      "module_id": "M11",
+      "ordinal": 10,
+      "prerequisite_ids": [
+        "M04"
+      ],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2027-04-27",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a streaming implementation and explain trade-offs in Streaming Practice 11",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M11",
+        "version": "v1"
+      },
+      "start_date": "2027-04-13",
+      "title": "Streaming Practice 11",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 5.0,
+      "end_date": "2027-05-24",
+      "module_id": "M14",
+      "ordinal": 11,
+      "prerequisite_ids": [
+        "M07"
+      ],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2027-05-25",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a communication implementation and explain trade-offs in Communication Practice 14",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M14",
+        "version": "v1"
+      },
+      "start_date": "2027-04-27",
+      "title": "Communication Practice 14",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 4.0,
+      "end_date": "2027-06-14",
+      "module_id": "M18",
+      "ordinal": 12,
+      "prerequisite_ids": [
+        "M11"
+      ],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2027-06-15",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a streaming implementation and explain trade-offs in Streaming Practice 18",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M18",
+        "version": "v1"
+      },
+      "start_date": "2027-05-25",
+      "title": "Streaming Practice 18",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": false,
+      "duration_hours": 6.0,
+      "end_date": "2027-07-12",
+      "module_id": "M25",
+      "ordinal": 13,
+      "prerequisite_ids": [
+        "M18",
+        "M11"
+      ],
+      "priority": 2.0,
+      "rubric": {
+        "checkpoint_date": "2027-07-13",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a streaming implementation and explain trade-offs in Streaming Practice 25",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M25",
+        "version": "v1"
+      },
+      "start_date": "2027-06-15",
+      "title": "Streaming Practice 25",
+      "why": "Selected for Testing; gap_weight=2, relevance=1.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 2.0,
+      "end_date": "2027-07-26",
+      "module_id": "M21",
+      "ordinal": 14,
+      "prerequisite_ids": [
+        "M14"
+      ],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2027-07-27",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a communication implementation and explain trade-offs in Communication Practice 21",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M21",
+        "version": "v1"
+      },
+      "start_date": "2027-07-13",
+      "title": "Communication Practice 21",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 4.0,
+      "end_date": "2027-08-16",
+      "module_id": "M28",
+      "ordinal": 15,
+      "prerequisite_ids": [
+        "M21",
+        "M14"
+      ],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2027-08-17",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a communication implementation and explain trade-offs in Communication Practice 28",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M28",
+        "version": "v1"
+      },
+      "start_date": "2027-07-27",
+      "title": "Communication Practice 28",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": false,
+      "duration_hours": 6.0,
+      "end_date": "2027-09-13",
+      "module_id": "M35",
+      "ordinal": 16,
+      "prerequisite_ids": [
+        "M28",
+        "M21"
+      ],
+      "priority": 2.0,
+      "rubric": {
+        "checkpoint_date": "2027-09-14",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a communication implementation and explain trade-offs in Communication Practice 35",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M35",
+        "version": "v1"
+      },
+      "start_date": "2027-08-17",
+      "title": "Communication Practice 35",
+      "why": "Selected for System Design; gap_weight=2, relevance=1.00, urgency=1.00; first 90 days."
+    }
+  ],
+  "plan_id": "PLAN-EMP-1001-v5",
+  "status": "DRAFT",
+  "version": 5,
+  "versions": {
+    "dataset_hash": "87e2c0f42793c1a96c88e62a9bb0fd7c4186ebade646a9355b7218fe380aa2f9",
+    "feature_version": "features-v1",
+    "registry_version": "1.0.0",
+    "rules_version": "gate-v1",
+    "scoring_version": "rules-v1"
+  }
+}

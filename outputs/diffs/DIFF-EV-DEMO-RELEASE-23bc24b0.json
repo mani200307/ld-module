@@ -1,0 +1,233 @@
+{
+  "capacity_after": 2.0,
+  "capacity_before": 6.0,
+  "changes": [
+    {
+      "field": "start_date",
+      "module_id": "M10",
+      "new_value": "2027-02-08",
+      "old_value": "2027-01-05",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M10",
+      "new_value": "2027-02-28",
+      "old_value": "2027-01-05",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M10",
+      "new_value": "2027-03-01",
+      "old_value": "2027-01-06",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M11",
+      "new_value": "2027-03-15",
+      "old_value": "2027-01-06",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M11",
+      "new_value": "2027-03-21",
+      "old_value": "2027-01-06",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M11",
+      "new_value": "2027-03-22",
+      "old_value": "2027-01-07",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M14",
+      "new_value": "2027-03-22",
+      "old_value": "2027-01-13",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M14",
+      "new_value": "2027-04-11",
+      "old_value": "2027-01-13",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M14",
+      "new_value": "2027-04-12",
+      "old_value": "2027-01-14",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M15",
+      "new_value": "2027-01-18",
+      "old_value": "2027-01-05",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M15",
+      "new_value": "2027-02-07",
+      "old_value": "2027-01-05",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M15",
+      "new_value": "2027-02-08",
+      "old_value": "2027-01-06",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M17",
+      "new_value": "2027-03-01",
+      "old_value": "2027-01-06",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M17",
+      "new_value": "2027-03-14",
+      "old_value": "2027-01-06",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M17",
+      "new_value": "2027-03-15",
+      "old_value": "2027-01-07",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M18",
+      "new_value": "2027-04-12",
+      "old_value": "2027-01-20",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M18",
+      "new_value": "2027-04-25",
+      "old_value": "2027-01-20",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M18",
+      "new_value": "2027-04-26",
+      "old_value": "2027-01-21",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M21",
+      "new_value": "2027-05-17",
+      "old_value": "2027-01-28",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M21",
+      "new_value": "2027-05-23",
+      "old_value": "2027-01-28",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M21",
+      "new_value": "2027-05-24",
+      "old_value": "2027-01-29",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M25",
+      "new_value": "2027-04-26",
+      "old_value": "2027-01-28",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M25",
+      "new_value": "2027-05-16",
+      "old_value": "2027-01-28",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M25",
+      "new_value": "2027-05-17",
+      "old_value": "2027-01-29",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M28",
+      "new_value": "2027-05-24",
+      "old_value": "2027-01-29",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M28",
+      "new_value": "2027-06-06",
+      "old_value": "2027-01-29",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M28",
+      "new_value": "2027-06-07",
+      "old_value": "2027-01-30",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M35",
+      "new_value": "2027-06-07",
+      "old_value": "2027-01-30",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M35",
+      "new_value": "2027-06-27",
+      "old_value": "2027-01-30",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M35",
+      "new_value": "2027-06-28",
+      "old_value": "2027-01-31",
+      "reason": "EV-DEMO-RELEASE-23bc24b0"
+    }
+  ],
+  "content_hash": "7f2328198f98f82239a7d2bc508c77cef1add2dc66d14f99dc89f72fd143c453",
+  "diff_id": "DIFF-EV-DEMO-RELEASE-23bc24b0",
+  "employee_id": "EMP-1001",
+  "event_id": "EV-DEMO-RELEASE-23bc24b0",
+  "from_version": 6,
+  "latency_ms": 1,
+  "modules_deferred": [],
+  "plan_id": "PLAN-EMP-1001-v7",
+  "status": "DRAFT",
+  "to_version": 7,
+  "versions": {
+    "dataset_hash": "87e2c0f42793c1a96c88e62a9bb0fd7c4186ebade646a9355b7218fe380aa2f9",
+    "feature_version": "features-v1",
+    "registry_version": "1.0.0",
+    "rules_version": "gate-v1",
+    "scoring_version": "rules-v1"
+  }
+}

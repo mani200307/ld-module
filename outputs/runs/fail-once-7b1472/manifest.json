@@ -1,0 +1,66 @@
+{
+  "code_commit": null,
+  "config_hash": "3b5a0ea0516070672bdc5782f4eba9d4a8a337c73022ad88d0047f86a49dcccb",
+  "dataset_hash": "dbf34969976e5565a068aaace078f922a4fad11cc2ca55a620e3a19eacea4b77",
+  "feature_registry_version": "1.0.0",
+  "finished_at": "2026-12-05T13:14:05.749283+00:00",
+  "only_employee": null,
+  "plan_hashes": {
+    "EMP-1001": "8511ed7874c9f3a1e9d61461bb99f8a833605bafe301e5af042896ddda353d9d",
+    "EMP-2001": "344011641ddede86fd558f940d94e0f767fb9a1fcbecdba8f297c87e5bffe6fc",
+    "EMP-3001": "04569766ba06d844e823f18c0b127576b2db9cc849b1b53fc8b375a19dfb458d"
+  },
+  "prompt_version": "deterministic-v1",
+  "rules_version": "gate-v1",
+  "run_id": "fail-once-7b1472",
+  "scoring_version": "rules-v1",
+  "stages": {
+    "feature_store": {
+      "attempts": 2,
+      "duration_ms": 1207.128,
+      "feature_hash": "918462665d88b868b82eec5627eb79a8a7ddedb325f8c19f6042ac75d118acad",
+      "record_count": 42,
+      "status": "success"
+    },
+    "ingest": {
+      "attempts": 1,
+      "counts": {
+        "adhoc": 9,
+        "catalogues": 2,
+        "profiles": 25,
+        "schedule": 5
+      },
+      "duration_ms": 98.489,
+      "record_count": 41,
+      "status": "success",
+      "vector_backend": "chromadb"
+    },
+    "plan_and_evaluation": {
+      "attempts": 1,
+      "duration_ms": 78.238,
+      "plan_hashes": {
+        "EMP-1001": "8511ed7874c9f3a1e9d61461bb99f8a833605bafe301e5af042896ddda353d9d",
+        "EMP-2001": "344011641ddede86fd558f940d94e0f767fb9a1fcbecdba8f297c87e5bffe6fc",
+        "EMP-3001": "04569766ba06d844e823f18c0b127576b2db9cc849b1b53fc8b375a19dfb458d"
+      },
+      "record_count": 3,
+      "status": "success"
+    },
+    "quality_gate": {
+      "attempts": 1,
+      "duration_ms": 765.242,
+      "passed": 40,
+      "quarantined": 4,
+      "record_count": 46,
+      "status": "success",
+      "warned": 2
+    },
+    "schedule_event_listener": {
+      "attempts": 1,
+      "duration_ms": 0.62,
+      "record_count": 0,
+      "status": "success"
+    }
+  },
+  "started_at": "2026-12-05T13:14:03.510103+00:00"
+}

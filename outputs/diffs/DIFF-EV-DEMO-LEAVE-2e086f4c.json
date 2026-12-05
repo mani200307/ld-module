@@ -1,0 +1,22 @@
+{
+  "capacity_after": 1.5,
+  "capacity_before": 6.0,
+  "changes": [],
+  "content_hash": "dca5fe907dd19df938ff63435fd59983e26113c2237cb1ebac74b28d0c6de248",
+  "diff_id": "DIFF-EV-DEMO-LEAVE-2e086f4c",
+  "employee_id": "EMP-2001",
+  "event_id": "EV-DEMO-LEAVE-2e086f4c",
+  "from_version": 2,
+  "latency_ms": 0,
+  "modules_deferred": [],
+  "plan_id": "PLAN-EMP-2001-v3",
+  "status": "DRAFT",
+  "to_version": 3,
+  "versions": {
+    "dataset_hash": "87e2c0f42793c1a96c88e62a9bb0fd7c4186ebade646a9355b7218fe380aa2f9",
+    "feature_version": "features-v1",
+    "registry_version": "1.0.0",
+    "rules_version": "gate-v1",
+    "scoring_version": "rules-v1"
+  }
+}

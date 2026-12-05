@@ -1,0 +1,614 @@
+{
+  "after": {
+    "as_of": "2026-12-14",
+    "at_risk_options": [
+      {
+        "days": 3,
+        "option": "extend_deadline",
+        "tradeoff": "Moves delivery date"
+      },
+      {
+        "modules": [
+          "M01",
+          "M02",
+          "M03",
+          "M04",
+          "M05",
+          "M08",
+          "M09",
+          "M10",
+          "M11",
+          "M12",
+          "M15",
+          "M16",
+          "M17",
+          "M18",
+          "M19",
+          "M21",
+          "M22",
+          "M23",
+          "M24",
+          "M25",
+          "M26",
+          "M27",
+          "M28",
+          "M29",
+          "M30",
+          "M31",
+          "M32",
+          "M33",
+          "M34",
+          "M35"
+        ],
+        "option": "defer_non_critical",
+        "tradeoff": "Requires manager approval"
+      },
+      {
+        "hours": 4,
+        "option": "add_reviewer_hours",
+        "tradeoff": "Requires SME capacity"
+      }
+    ],
+    "content_hash": "04569766ba06d844e823f18c0b127576b2db9cc849b1b53fc8b375a19dfb458d",
+    "deferred_modules": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12",
+      "M15",
+      "M16",
+      "M17",
+      "M18",
+      "M19",
+      "M21",
+      "M22",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M29",
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35"
+    ],
+    "employee_id": "EMP-3001",
+    "features": {
+      "capacity_ratio": 6.0,
+      "high_load_weeks": 0.0,
+      "improvement_severity": 0.6,
+      "interview_strength": 3.5,
+      "jd_semantic_similarity": 0.009355826821650974,
+      "jd_skill_coverage": 0.5,
+      "load_factor": 0.0,
+      "prerequisite_depth": 0.0,
+      "promotion_readiness_gap": 0.0,
+      "ramp_urgency": 0.875,
+      "stack_delta": 3.0,
+      "unsaid_responsibility_delta": 0.0,
+      "weekly_available_hours": 6.0
+    },
+    "gaps": [
+      "Kafka",
+      "Streaming",
+      "Observability"
+    ],
+    "journey": "poc",
+    "modules": [
+      {
+        "added_prerequisite": true,
+        "duration_hours": 2.0,
+        "end_date": "2026-12-14",
+        "module_id": "M06",
+        "ordinal": 1,
+        "prerequisite_ids": [],
+        "priority": 0.0,
+        "rubric": {
+          "checkpoint_date": "2026-12-15",
+          "criteria": [
+            {
+              "name": "correctness",
+              "weight": 0.6
+            },
+            {
+              "name": "explanation",
+              "weight": 0.4
+            }
+          ],
+          "evidence_required": [
+            "working artifact or demo",
+            "reviewer scorecard"
+          ],
+          "hands_on_task": "Complete a leadership implementation and explain trade-offs in Leadership Practice 06",
+          "pass_threshold": 0.7,
+          "reviewer_id": "SME-001",
+          "reviewer_role": "SME assessor",
+          "rubric_id": "R-M06",
+          "version": "v1"
+        },
+        "start_date": "2026-12-14",
+        "title": "Leadership Practice 06",
+        "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=0.88; time-boxed critical path."
+      },
+      {
+        "added_prerequisite": false,
+        "duration_hours": 4.0,
+        "end_date": "2026-12-15",
+        "module_id": "M13",
+        "ordinal": 2,
+        "prerequisite_ids": [
+          "M06"
+        ],
+        "priority": 1.75,
+        "rubric": {
+          "checkpoint_date": "2026-12-16",
+          "criteria": [
+            {
+              "name": "correctness",
+              "weight": 0.6
+            },
+            {
+              "name": "explanation",
+              "weight": 0.4
+            }
+          ],
+          "evidence_required": [
+            "working artifact or demo",
+            "reviewer scorecard"
+          ],
+          "hands_on_task": "Complete a leadership implementation and explain trade-offs in Leadership Practice 13",
+          "pass_threshold": 0.7,
+          "reviewer_id": "SME-001",
+          "reviewer_role": "SME assessor",
+          "rubric_id": "R-M13",
+          "version": "v1"
+        },
+        "start_date": "2026-12-15",
+        "title": "Leadership Practice 13",
+        "why": "Selected for Kafka; gap_weight=2, relevance=1.00, urgency=0.88; time-boxed critical path."
+      },
+      {
+        "added_prerequisite": false,
+        "duration_hours": 6.0,
+        "end_date": "2026-12-21",
+        "module_id": "M20",
+        "ordinal": 3,
+        "prerequisite_ids": [
+          "M13"
+        ],
+        "priority": 1.75,
+        "rubric": {
+          "checkpoint_date": "2026-12-22",
+          "criteria": [
+            {
+              "name": "correctness",
+              "weight": 0.6
+            },
+            {
+              "name": "explanation",
+              "weight": 0.4
+            }
+          ],
+          "evidence_required": [
+            "working artifact or demo",
+            "reviewer scorecard"
+          ],
+          "hands_on_task": "Complete a leadership implementation and explain trade-offs in Leadership Practice 20",
+          "pass_threshold": 0.7,
+          "reviewer_id": "SME-001",
+          "reviewer_role": "SME assessor",
+          "rubric_id": "R-M20",
+          "version": "v1"
+        },
+        "start_date": "2026-12-21",
+        "title": "Leadership Practice 20",
+        "why": "Selected for Observability; gap_weight=2, relevance=1.00, urgency=0.88; time-boxed critical path."
+      },
+      {
+        "added_prerequisite": true,
+        "duration_hours": 3.0,
+        "end_date": "2026-12-28",
+        "module_id": "M07",
+        "ordinal": 4,
+        "prerequisite_ids": [],
+        "priority": 0.0,
+        "rubric": {
+          "checkpoint_date": "2026-12-29",
+          "criteria": [
+            {
+              "name": "correctness",
+              "weight": 0.6
+            },
+            {
+              "name": "explanation",
+              "weight": 0.4
+            }
+          ],
+          "evidence_required": [
+            "working artifact or demo",
+            "reviewer scorecard"
+          ],
+          "hands_on_task": "Complete a communication implementation and explain trade-offs in Communication Practice 07",
+          "pass_threshold": 0.7,
+          "reviewer_id": "SME-001",
+          "reviewer_role": "SME assessor",
+          "rubric_id": "R-M07",
+          "version": "v1"
+        },
+        "start_date": "2026-12-28",
+        "title": "Communication Practice 07",
+        "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=0.88; time-boxed critical path."
+      },
+      {
+        "added_prerequisite": false,
+        "duration_hours": 5.0,
+        "end_date": "2027-01-04",
+        "module_id": "M14",
+        "ordinal": 5,
+        "prerequisite_ids": [
+          "M07"
+        ],
+        "priority": 1.75,
+        "rubric": {
+          "checkpoint_date": "2027-01-05",
+          "criteria": [
+            {
+              "name": "correctness",
+              "weight": 0.6
+            },
+            {
+              "name": "explanation",
+              "weight": 0.4
+            }
+          ],
+          "evidence_required": [
+            "working artifact or demo",
+            "reviewer scorecard"
+          ],
+          "hands_on_task": "Complete a communication implementation and explain trade-offs in Communication Practice 14",
+          "pass_threshold": 0.7,
+          "reviewer_id": "SME-001",
+          "reviewer_role": "SME assessor",
+          "rubric_id": "R-M14",
+          "version": "v1"
+        },
+        "start_date": "2026-12-29",
+        "title": "Communication Practice 14",
+        "why": "Selected for Streaming; gap_weight=2, relevance=1.00, urgency=0.88; time-boxed critical path."
+      }
+    ],
+    "plan_id": "PLAN-EMP-3001-v2",
+    "status": "AT_RISK",
+    "version": 2,
+    "versions": {
+      "dataset_hash": "87e2c0f42793c1a96c88e62a9bb0fd7c4186ebade646a9355b7218fe380aa2f9",
+      "feature_version": "features-v1",
+      "registry_version": "1.0.0",
+      "rules_version": "gate-v1",
+      "scoring_version": "rules-v1"
+    }
+  },
+  "before": {
+    "as_of": "2026-12-14",
+    "content_hash": "04569766ba06d844e823f18c0b127576b2db9cc849b1b53fc8b375a19dfb458d",
+    "deferred_modules": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12",
+      "M15",
+      "M16",
+      "M17",
+      "M18",
+      "M19",
+      "M21",
+      "M22",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M29",
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35"
+    ],
+    "employee_id": "EMP-3001",
+    "features": {
+      "capacity_ratio": 6.0,
+      "high_load_weeks": 0.0,
+      "improvement_severity": 0.6,
+      "interview_strength": 3.5,
+      "jd_semantic_similarity": 0.009355826821650974,
+      "jd_skill_coverage": 0.5,
+      "load_factor": 0.0,
+      "prerequisite_depth": 0.0,
+      "promotion_readiness_gap": 0.0,
+      "ramp_urgency": 0.875,
+      "stack_delta": 3.0,
+      "unsaid_responsibility_delta": 0.0,
+      "weekly_available_hours": 6.0
+    },
+    "gaps": [
+      "Kafka",
+      "Streaming",
+      "Observability"
+    ],
+    "journey": "poc",
+    "modules": [
+      {
+        "added_prerequisite": true,
+        "duration_hours": 2.0,
+        "end_date": "2026-12-14",
+        "module_id": "M06",
+        "ordinal": 1,
+        "prerequisite_ids": [],
+        "priority": 0.0,
+        "rubric": {
+          "checkpoint_date": "2026-12-15",
+          "criteria": [
+            {
+              "name": "correctness",
+              "weight": 0.6
+            },
+            {
+              "name": "explanation",
+              "weight": 0.4
+            }
+          ],
+          "evidence_required": [
+            "working artifact or demo",
+            "reviewer scorecard"
+          ],
+          "hands_on_task": "Complete a leadership implementation and explain trade-offs in Leadership Practice 06",
+          "pass_threshold": 0.7,
+          "reviewer_id": "SME-001",
+          "reviewer_role": "SME assessor",
+          "rubric_id": "R-M06",
+          "version": "v1"
+        },
+        "start_date": "2026-12-14",
+        "title": "Leadership Practice 06",
+        "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=0.88; time-boxed critical path."
+      },
+      {
+        "added_prerequisite": false,
+        "duration_hours": 4.0,
+        "end_date": "2026-12-15",
+        "module_id": "M13",
+        "ordinal": 2,
+        "prerequisite_ids": [
+          "M06"
+        ],
+        "priority": 1.75,
+        "rubric": {
+          "checkpoint_date": "2026-12-16",
+          "criteria": [
+            {
+              "name": "correctness",
+              "weight": 0.6
+            },
+            {
+              "name": "explanation",
+              "weight": 0.4
+            }
+          ],
+          "evidence_required": [
+            "working artifact or demo",
+            "reviewer scorecard"
+          ],
+          "hands_on_task": "Complete a leadership implementation and explain trade-offs in Leadership Practice 13",
+          "pass_threshold": 0.7,
+          "reviewer_id": "SME-001",
+          "reviewer_role": "SME assessor",
+          "rubric_id": "R-M13",
+          "version": "v1"
+        },
+        "start_date": "2026-12-15",
+        "title": "Leadership Practice 13",
+        "why": "Selected for Kafka; gap_weight=2, relevance=1.00, urgency=0.88; time-boxed critical path."
+      },
+      {
+        "added_prerequisite": false,
+        "duration_hours": 6.0,
+        "end_date": "2026-12-21",
+        "module_id": "M20",
+        "ordinal": 3,
+        "prerequisite_ids": [
+          "M13"
+        ],
+        "priority": 1.75,
+        "rubric": {
+          "checkpoint_date": "2026-12-22",
+          "criteria": [
+            {
+              "name": "correctness",
+              "weight": 0.6
+            },
+            {
+              "name": "explanation",
+              "weight": 0.4
+            }
+          ],
+          "evidence_required": [
+            "working artifact or demo",
+            "reviewer scorecard"
+          ],
+          "hands_on_task": "Complete a leadership implementation and explain trade-offs in Leadership Practice 20",
+          "pass_threshold": 0.7,
+          "reviewer_id": "SME-001",
+          "reviewer_role": "SME assessor",
+          "rubric_id": "R-M20",
+          "version": "v1"
+        },
+        "start_date": "2026-12-21",
+        "title": "Leadership Practice 20",
+        "why": "Selected for Observability; gap_weight=2, relevance=1.00, urgency=0.88; time-boxed critical path."
+      },
+      {
+        "added_prerequisite": true,
+        "duration_hours": 3.0,
+        "end_date": "2026-12-28",
+        "module_id": "M07",
+        "ordinal": 4,
+        "prerequisite_ids": [],
+        "priority": 0.0,
+        "rubric": {
+          "checkpoint_date": "2026-12-29",
+          "criteria": [
+            {
+              "name": "correctness",
+              "weight": 0.6
+            },
+            {
+              "name": "explanation",
+              "weight": 0.4
+            }
+          ],
+          "evidence_required": [
+            "working artifact or demo",
+            "reviewer scorecard"
+          ],
+          "hands_on_task": "Complete a communication implementation and explain trade-offs in Communication Practice 07",
+          "pass_threshold": 0.7,
+          "reviewer_id": "SME-001",
+          "reviewer_role": "SME assessor",
+          "rubric_id": "R-M07",
+          "version": "v1"
+        },
+        "start_date": "2026-12-28",
+        "title": "Communication Practice 07",
+        "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=0.88; time-boxed critical path."
+      },
+      {
+        "added_prerequisite": false,
+        "duration_hours": 5.0,
+        "end_date": "2027-01-04",
+        "module_id": "M14",
+        "ordinal": 5,
+        "prerequisite_ids": [
+          "M07"
+        ],
+        "priority": 1.75,
+        "rubric": {
+          "checkpoint_date": "2027-01-05",
+          "criteria": [
+            {
+              "name": "correctness",
+              "weight": 0.6
+            },
+            {
+              "name": "explanation",
+              "weight": 0.4
+            }
+          ],
+          "evidence_required": [
+            "working artifact or demo",
+            "reviewer scorecard"
+          ],
+          "hands_on_task": "Complete a communication implementation and explain trade-offs in Communication Practice 14",
+          "pass_threshold": 0.7,
+          "reviewer_id": "SME-001",
+          "reviewer_role": "SME assessor",
+          "rubric_id": "R-M14",
+          "version": "v1"
+        },
+        "start_date": "2027-01-04",
+        "title": "Communication Practice 14",
+        "why": "Selected for Streaming; gap_weight=2, relevance=1.00, urgency=0.88; time-boxed critical path."
+      }
+    ],
+    "plan_id": "PLAN-EMP-3001-v1",
+    "status": "DRAFT",
+    "version": 1,
+    "versions": {
+      "dataset_hash": "87e2c0f42793c1a96c88e62a9bb0fd7c4186ebade646a9355b7218fe380aa2f9",
+      "feature_version": "features-v1",
+      "registry_version": "1.0.0",
+      "rules_version": "gate-v1",
+      "scoring_version": "rules-v1"
+    }
+  },
+  "diff": {
+    "capacity_after": 6.0,
+    "capacity_before": 6.0,
+    "changes": [
+      {
+        "field": "start_date",
+        "module_id": "M14",
+        "new_value": "2026-12-29",
+        "old_value": "2027-01-04",
+        "reason": "EV-DEMO-POC-a6e9f7f8"
+      }
+    ],
+    "content_hash": "7148764f10d50582fa5a61016440152ee9b13f3b341f5bac8cb85d70670b3cc5",
+    "diff_id": "DIFF-EV-DEMO-POC-a6e9f7f8",
+    "employee_id": "EMP-3001",
+    "event_id": "EV-DEMO-POC-a6e9f7f8",
+    "from_version": 1,
+    "latency_ms": 0.802,
+    "modules_deferred": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12",
+      "M15",
+      "M16",
+      "M17",
+      "M18",
+      "M19",
+      "M21",
+      "M22",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M29",
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35"
+    ],
+    "plan_id": "PLAN-EMP-3001-v2",
+    "status": "AT_RISK",
+    "to_version": 2,
+    "versions": {
+      "dataset_hash": "87e2c0f42793c1a96c88e62a9bb0fd7c4186ebade646a9355b7218fe380aa2f9",
+      "feature_version": "features-v1",
+      "registry_version": "1.0.0",
+      "rules_version": "gate-v1",
+      "scoring_version": "rules-v1"
+    },
+    "what_if": false
+  }
+}

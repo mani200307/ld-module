@@ -1,0 +1,9 @@
+{
+  "stages": {
+    "broken": {
+      "attempts": 1,
+      "error": "fail",
+      "status": "failed"
+    }
+  }
+}

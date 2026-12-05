@@ -1,0 +1,32 @@
+from __future__ import annotations
+import json,sys
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'src'))
+from ldpipe.ingestion.retry import retry
+from ldpipe.ingestion.parsers import load_taxonomy,parse_text
+from ldpipe.storage.bronze import ingest_file
+
+def test_retry_then_success_and_exhaustion():
+    attempts=[]
+    assert retry(lambda:'ok',inject_failure=True,on_attempt=lambda *x:attempts.append(x))=='ok'
+    assert attempts==[(1,'failure','TimeoutError'),(2,'success','')]
+    exhausted=[]
+    try:
+        retry(lambda:(_ for _ in ()).throw(ConnectionError('offline')),on_attempt=lambda *x:exhausted.append(x))
+    except ConnectionError:
+        pass
+    assert len(exhausted)==3 and exhausted[-1][1]=='failure'
+
+def test_bronze_idempotency(tmp_path):
+    src=tmp_path/'input.txt';src.write_text('synthetic')
+    a=ingest_file(src,'SRC','test',tmp_path/'bronze'); first=(tmp_path/'bronze/manifest.json').read_bytes()
+    b=ingest_file(src,'SRC','test',tmp_path/'bronze')
+    assert a['sha256']==b['sha256'] and first==(tmp_path/'bronze/manifest.json').read_bytes()
+
+def test_case_one_parser_reconciliation():
+    text=ROOT/'data/raw/profiles/week1_notes/EMP-1001.txt'
+    rows=parse_text(text,load_taxonomy(ROOT/'config/skills_taxonomy.yaml'),{'support service handoffs'})
+    relations={r['relation'] for r in rows}
+    assert {'covered','new_unsaid','conflicting'} <= relations
+    assert all(r['span']['end']>r['span']['start'] and r['confidence'] for r in rows)

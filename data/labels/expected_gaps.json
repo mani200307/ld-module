@@ -1,0 +1,16 @@
+{
+  "EMP-1001": [
+    "Testing",
+    "System Design",
+    "Communication"
+  ],
+  "EMP-2001": [
+    "Mentoring",
+    "Communication"
+  ],
+  "EMP-3001": [
+    "Kafka",
+    "Streaming",
+    "Observability"
+  ]
+}

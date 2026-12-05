@@ -1,0 +1,9 @@
+{
+  "original_reference": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9003.json",
+  "reason": "Joining date is invalid or after the pipeline reference date.",
+  "reason_codes": [
+    "Q_CONTRADICT"
+  ],
+  "record_id": "EMP-9003",
+  "source_id": "EMP-9003"
+}

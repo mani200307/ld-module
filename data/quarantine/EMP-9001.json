@@ -1,0 +1,9 @@
+{
+  "original_reference": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9001.json",
+  "reason": "Job description version is missing.",
+  "reason_codes": [
+    "Q_REQUIRED"
+  ],
+  "record_id": "EMP-9001",
+  "source_id": "EMP-9001"
+}

@@ -1,0 +1,233 @@
+{
+  "capacity_after": 1.5,
+  "capacity_before": 6.0,
+  "changes": [
+    {
+      "field": "start_date",
+      "module_id": "M08",
+      "new_value": "2026-12-29",
+      "old_value": "2027-02-01",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M08",
+      "new_value": "2027-01-18",
+      "old_value": "2027-02-21",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M08",
+      "new_value": "2027-01-19",
+      "old_value": "2027-02-22",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M09",
+      "new_value": "2027-02-16",
+      "old_value": "2027-03-22",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M09",
+      "new_value": "2027-03-15",
+      "old_value": "2027-04-18",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M09",
+      "new_value": "2027-03-16",
+      "old_value": "2027-04-19",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M10",
+      "new_value": "2027-03-30",
+      "old_value": "2027-05-03",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M10",
+      "new_value": "2027-04-26",
+      "old_value": "2027-05-30",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M10",
+      "new_value": "2027-04-27",
+      "old_value": "2027-05-31",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M14",
+      "new_value": "2027-05-11",
+      "old_value": "2027-06-14",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M14",
+      "new_value": "2027-06-07",
+      "old_value": "2027-07-11",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M14",
+      "new_value": "2027-06-08",
+      "old_value": "2027-07-12",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M15",
+      "new_value": "2027-01-19",
+      "old_value": "2027-02-22",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M15",
+      "new_value": "2027-02-15",
+      "old_value": "2027-03-21",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M15",
+      "new_value": "2027-02-16",
+      "old_value": "2027-03-22",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M16",
+      "new_value": "2027-03-16",
+      "old_value": "2027-04-19",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M16",
+      "new_value": "2027-03-29",
+      "old_value": "2027-05-02",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M16",
+      "new_value": "2027-03-30",
+      "old_value": "2027-05-03",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M17",
+      "new_value": "2027-04-27",
+      "old_value": "2027-05-31",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M17",
+      "new_value": "2027-05-10",
+      "old_value": "2027-06-13",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M17",
+      "new_value": "2027-05-11",
+      "old_value": "2027-06-14",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M21",
+      "new_value": "2027-06-08",
+      "old_value": "2027-07-12",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M21",
+      "new_value": "2027-06-21",
+      "old_value": "2027-07-25",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M21",
+      "new_value": "2027-06-22",
+      "old_value": "2027-07-26",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M28",
+      "new_value": "2027-06-22",
+      "old_value": "2027-07-26",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M28",
+      "new_value": "2027-07-12",
+      "old_value": "2027-08-15",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M28",
+      "new_value": "2027-07-13",
+      "old_value": "2027-08-16",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M35",
+      "new_value": "2027-07-13",
+      "old_value": "2027-08-16",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M35",
+      "new_value": "2027-08-09",
+      "old_value": "2027-09-12",
+      "reason": "EV-MAKE-b2dcda58"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M35",
+      "new_value": "2027-08-10",
+      "old_value": "2027-09-13",
+      "reason": "EV-MAKE-b2dcda58"
+    }
+  ],
+  "content_hash": "3bf248bbcb81ac81bc39cd61f8d7a1f71b853fde1af6e3cae378640f61d454c9",
+  "diff_id": "DIFF-EV-MAKE-b2dcda58",
+  "employee_id": "EMP-2001",
+  "event_id": "EV-MAKE-b2dcda58",
+  "from_version": 2,
+  "latency_ms": 1.758,
+  "modules_deferred": [],
+  "plan_id": "PLAN-EMP-2001-v3",
+  "status": "DRAFT",
+  "to_version": 3,
+  "versions": {
+    "dataset_hash": "87e2c0f42793c1a96c88e62a9bb0fd7c4186ebade646a9355b7218fe380aa2f9",
+    "feature_version": "features-v1",
+    "registry_version": "1.0.0",
+    "rules_version": "gate-v1",
+    "scoring_version": "rules-v1"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "original_reference": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9005.json",
+  "reason": "Missing required fields: employee_id. Journey value is not supported.",
+  "reason_codes": [
+    "Q_REQUIRED",
+    "Q_ENUM"
+  ],
+  "record_id": "EMP-9005",
+  "source_id": "EMP-9005"
+}

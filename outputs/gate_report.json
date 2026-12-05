@@ -1,0 +1,698 @@
+[
+  {
+    "fallback_used": [],
+    "outcome": "pass",
+    "pii_types_found": {},
+    "record_id": "EMP-1001",
+    "rule_ids": [],
+    "rule_results": [
+      {
+        "field": null,
+        "message": "Record must be a JSON object.",
+        "rule_id": "Q_SCHEMA",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Required fields are present.",
+        "rule_id": "Q_REQUIRED",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Journey value is supported.",
+        "rule_id": "Q_ENUM",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Job description is current.",
+        "rule_id": "Q_JD_STALE",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Rubric version is current or not applicable.",
+        "rule_id": "Q_RUBRIC_STALE",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "No sharp feedback conflict detected.",
+        "rule_id": "Q_FEEDBACK_CONFLICT",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Schedule feed is available.",
+        "rule_id": "Q_SCHEDULE_MISSING",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "No PII detected.",
+        "rule_id": "Q_PII",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Core fields are consistent.",
+        "rule_id": "Q_CONTRADICT",
+        "severity": "block",
+        "status": "pass"
+      }
+    ],
+    "source_id": "EMP-1001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/employees.csv"
+  },
+  {
+    "fallback_used": [],
+    "outcome": "pass",
+    "pii_types_found": {},
+    "record_id": "EMP-2001",
+    "rule_ids": [],
+    "rule_results": [
+      {
+        "field": null,
+        "message": "Record must be a JSON object.",
+        "rule_id": "Q_SCHEMA",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Required fields are present.",
+        "rule_id": "Q_REQUIRED",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Journey value is supported.",
+        "rule_id": "Q_ENUM",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Job description is current.",
+        "rule_id": "Q_JD_STALE",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Rubric version is current or not applicable.",
+        "rule_id": "Q_RUBRIC_STALE",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "No sharp feedback conflict detected.",
+        "rule_id": "Q_FEEDBACK_CONFLICT",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Schedule feed is available.",
+        "rule_id": "Q_SCHEDULE_MISSING",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "No PII detected.",
+        "rule_id": "Q_PII",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Core fields are consistent.",
+        "rule_id": "Q_CONTRADICT",
+        "severity": "block",
+        "status": "pass"
+      }
+    ],
+    "source_id": "EMP-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/employees.csv"
+  },
+  {
+    "fallback_used": [],
+    "outcome": "pass",
+    "pii_types_found": {},
+    "record_id": "EMP-3001",
+    "rule_ids": [],
+    "rule_results": [
+      {
+        "field": null,
+        "message": "Record must be a JSON object.",
+        "rule_id": "Q_SCHEMA",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Required fields are present.",
+        "rule_id": "Q_REQUIRED",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Journey value is supported.",
+        "rule_id": "Q_ENUM",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Job description is current.",
+        "rule_id": "Q_JD_STALE",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Rubric version is current or not applicable.",
+        "rule_id": "Q_RUBRIC_STALE",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "No sharp feedback conflict detected.",
+        "rule_id": "Q_FEEDBACK_CONFLICT",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Schedule feed is available.",
+        "rule_id": "Q_SCHEDULE_MISSING",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "No PII detected.",
+        "rule_id": "Q_PII",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Core fields are consistent.",
+        "rule_id": "Q_CONTRADICT",
+        "severity": "block",
+        "status": "pass"
+      }
+    ],
+    "source_id": "EMP-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/employees.csv"
+  },
+  {
+    "fallback_used": [],
+    "outcome": "quarantine",
+    "pii_types_found": {},
+    "record_id": "EMP-9001",
+    "rule_ids": [
+      "Q_REQUIRED"
+    ],
+    "rule_results": [
+      {
+        "field": null,
+        "message": "Record must be a JSON object.",
+        "rule_id": "Q_SCHEMA",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Required fields are present.",
+        "rule_id": "Q_REQUIRED",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Journey value is supported.",
+        "rule_id": "Q_ENUM",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": "jd_version",
+        "message": "Job description version is missing.",
+        "rule_id": "Q_REQUIRED",
+        "severity": "block",
+        "status": "fail"
+      },
+      {
+        "field": null,
+        "message": "Rubric version is current or not applicable.",
+        "rule_id": "Q_RUBRIC_STALE",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "No sharp feedback conflict detected.",
+        "rule_id": "Q_FEEDBACK_CONFLICT",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Schedule feed is available.",
+        "rule_id": "Q_SCHEDULE_MISSING",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "No PII detected.",
+        "rule_id": "Q_PII",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Core fields are consistent.",
+        "rule_id": "Q_CONTRADICT",
+        "severity": "block",
+        "status": "pass"
+      }
+    ],
+    "source_id": "EMP-9001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9001.json"
+  },
+  {
+    "fallback_used": [],
+    "outcome": "warn",
+    "pii_types_found": {
+      "aadhaar": 1,
+      "email": 1,
+      "pan": 1,
+      "phone": 1
+    },
+    "record_id": "EMP-9002",
+    "rule_ids": [
+      "Q_PII"
+    ],
+    "rule_results": [
+      {
+        "field": null,
+        "message": "Record must be a JSON object.",
+        "rule_id": "Q_SCHEMA",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Required fields are present.",
+        "rule_id": "Q_REQUIRED",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Journey value is supported.",
+        "rule_id": "Q_ENUM",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Job description is current.",
+        "rule_id": "Q_JD_STALE",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Rubric version is current or not applicable.",
+        "rule_id": "Q_RUBRIC_STALE",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "No sharp feedback conflict detected.",
+        "rule_id": "Q_FEEDBACK_CONFLICT",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Schedule feed is available.",
+        "rule_id": "Q_SCHEDULE_MISSING",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": "text",
+        "message": "PII found in text; it will be masked before Silver.",
+        "rule_id": "Q_PII",
+        "severity": "warn",
+        "status": "warn"
+      },
+      {
+        "field": null,
+        "message": "Core fields are consistent.",
+        "rule_id": "Q_CONTRADICT",
+        "severity": "block",
+        "status": "pass"
+      }
+    ],
+    "source_id": "EMP-9002",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9002.json"
+  },
+  {
+    "fallback_used": [],
+    "outcome": "quarantine",
+    "pii_types_found": {},
+    "record_id": "EMP-9003",
+    "rule_ids": [
+      "Q_FEEDBACK_CONFLICT",
+      "Q_CONTRADICT"
+    ],
+    "rule_results": [
+      {
+        "field": null,
+        "message": "Record must be a JSON object.",
+        "rule_id": "Q_SCHEMA",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Required fields are present.",
+        "rule_id": "Q_REQUIRED",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Journey value is supported.",
+        "rule_id": "Q_ENUM",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Job description is current.",
+        "rule_id": "Q_JD_STALE",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Rubric version is current or not applicable.",
+        "rule_id": "Q_RUBRIC_STALE",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": "verdict",
+        "message": "Feedback verdict conflicts with uniformly high ratings; preserve both for human review.",
+        "rule_id": "Q_FEEDBACK_CONFLICT",
+        "severity": "warn",
+        "status": "warn"
+      },
+      {
+        "field": null,
+        "message": "Schedule feed is available.",
+        "rule_id": "Q_SCHEDULE_MISSING",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "No PII detected.",
+        "rule_id": "Q_PII",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": "join_date",
+        "message": "Joining date is invalid or after the pipeline reference date.",
+        "rule_id": "Q_CONTRADICT",
+        "severity": "block",
+        "status": "fail"
+      }
+    ],
+    "source_id": "EMP-9003",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9003.json"
+  },
+  {
+    "fallback_used": [
+      "latest_jd",
+      "default_capacity"
+    ],
+    "outcome": "warn",
+    "pii_types_found": {},
+    "record_id": "EMP-9004",
+    "rule_ids": [
+      "Q_JD_STALE",
+      "Q_SCHEDULE_MISSING"
+    ],
+    "rule_results": [
+      {
+        "field": null,
+        "message": "Record must be a JSON object.",
+        "rule_id": "Q_SCHEMA",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Required fields are present.",
+        "rule_id": "Q_REQUIRED",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Journey value is supported.",
+        "rule_id": "Q_ENUM",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": "jd_version",
+        "message": "Older job description found; latest effective version will be used.",
+        "rule_id": "Q_JD_STALE",
+        "severity": "warn",
+        "status": "warn"
+      },
+      {
+        "field": null,
+        "message": "Rubric version is current or not applicable.",
+        "rule_id": "Q_RUBRIC_STALE",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "No sharp feedback conflict detected.",
+        "rule_id": "Q_FEEDBACK_CONFLICT",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": "schedule",
+        "message": "Schedule feed is missing; use flagged default capacity of 6 hours/week.",
+        "rule_id": "Q_SCHEDULE_MISSING",
+        "severity": "warn",
+        "status": "warn"
+      },
+      {
+        "field": null,
+        "message": "No PII detected.",
+        "rule_id": "Q_PII",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Core fields are consistent.",
+        "rule_id": "Q_CONTRADICT",
+        "severity": "block",
+        "status": "pass"
+      }
+    ],
+    "source_id": "EMP-9004",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9004.json"
+  },
+  {
+    "fallback_used": [],
+    "outcome": "quarantine",
+    "pii_types_found": {},
+    "record_id": "EMP-9005",
+    "rule_ids": [
+      "Q_REQUIRED",
+      "Q_ENUM"
+    ],
+    "rule_results": [
+      {
+        "field": null,
+        "message": "Record must be a JSON object.",
+        "rule_id": "Q_SCHEMA",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": "employee_id",
+        "message": "Missing required fields: employee_id.",
+        "rule_id": "Q_REQUIRED",
+        "severity": "block",
+        "status": "fail"
+      },
+      {
+        "field": "journey",
+        "message": "Journey value is not supported.",
+        "rule_id": "Q_ENUM",
+        "severity": "block",
+        "status": "fail"
+      },
+      {
+        "field": null,
+        "message": "Job description is current.",
+        "rule_id": "Q_JD_STALE",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Rubric version is current or not applicable.",
+        "rule_id": "Q_RUBRIC_STALE",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "No sharp feedback conflict detected.",
+        "rule_id": "Q_FEEDBACK_CONFLICT",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Schedule feed is available.",
+        "rule_id": "Q_SCHEDULE_MISSING",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "No PII detected.",
+        "rule_id": "Q_PII",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Core fields are consistent.",
+        "rule_id": "Q_CONTRADICT",
+        "severity": "block",
+        "status": "pass"
+      }
+    ],
+    "source_id": "EMP-9005",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9005.json"
+  },
+  {
+    "fallback_used": [
+      "latest_jd"
+    ],
+    "outcome": "quarantine",
+    "pii_types_found": {
+      "email": 1
+    },
+    "record_id": "EMP-9999",
+    "rule_ids": [
+      "Q_ENUM",
+      "Q_JD_STALE",
+      "Q_PII",
+      "Q_CONTRADICT"
+    ],
+    "rule_results": [
+      {
+        "field": null,
+        "message": "Record must be a JSON object.",
+        "rule_id": "Q_SCHEMA",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Required fields are present.",
+        "rule_id": "Q_REQUIRED",
+        "severity": "block",
+        "status": "pass"
+      },
+      {
+        "field": "journey",
+        "message": "Journey value is not supported.",
+        "rule_id": "Q_ENUM",
+        "severity": "block",
+        "status": "fail"
+      },
+      {
+        "field": "jd_version",
+        "message": "Older job description found; latest effective version will be used.",
+        "rule_id": "Q_JD_STALE",
+        "severity": "warn",
+        "status": "warn"
+      },
+      {
+        "field": null,
+        "message": "Rubric version is current or not applicable.",
+        "rule_id": "Q_RUBRIC_STALE",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "No sharp feedback conflict detected.",
+        "rule_id": "Q_FEEDBACK_CONFLICT",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": null,
+        "message": "Schedule feed is available.",
+        "rule_id": "Q_SCHEDULE_MISSING",
+        "severity": "warn",
+        "status": "pass"
+      },
+      {
+        "field": "identity",
+        "message": "PII detected in forbidden identity field.",
+        "rule_id": "Q_PII",
+        "severity": "block",
+        "status": "fail"
+      },
+      {
+        "field": "join_date",
+        "message": "Joining date is invalid or after the pipeline reference date.",
+        "rule_id": "Q_CONTRADICT",
+        "severity": "block",
+        "status": "fail"
+      }
+    ],
+    "source_id": "EMP-9999",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9999.json"
+  }
+]

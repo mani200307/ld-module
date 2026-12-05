@@ -1,0 +1,11 @@
+{
+  "original_reference": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9999.json",
+  "reason": "Journey value is not supported. PII detected in forbidden identity field. Joining date is invalid or after the pipeline reference date.",
+  "reason_codes": [
+    "Q_ENUM",
+    "Q_PII",
+    "Q_CONTRADICT"
+  ],
+  "record_id": "EMP-9999",
+  "source_id": "EMP-9999"
+}
