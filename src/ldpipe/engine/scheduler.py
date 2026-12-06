@@ -47,5 +47,4 @@ def recalculate(plan:dict[str,Any],event:dict[str,Any],*,capacity_after:float,bl
             after['status']='AT_RISK'; after['at_risk_options']=[{"option":"extend_deadline","days":(critical_end-date.fromisoformat(deadline)).days,"tradeoff":"Moves delivery date"},{"option":"defer_non_critical","modules":after.get('deferred_modules',[]),"tradeoff":"Requires manager approval"},{"option":"add_reviewer_hours","hours":4,"tradeoff":"Requires SME capacity"}]
     cap_before=float(plan.get('features',{}).get('weekly_available_hours',6.0))
     diff=timeline_diff(before,after,event,cap_before,cap)
-    if what_if: after=plan
     return after,diff

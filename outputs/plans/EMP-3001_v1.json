@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-14",
-  "content_hash": "04569766ba06d844e823f18c0b127576b2db9cc849b1b53fc8b375a19dfb458d",
+  "content_hash": "65a6e93b079dace53e24cab20f5d3b101793500aa67b7cca7da0010b090ded89",
   "deferred_modules": [
     "M01",
     "M02",
@@ -44,15 +44,89 @@
     "load_factor": 0.0,
     "prerequisite_depth": 0.0,
     "promotion_readiness_gap": 0.0,
-    "ramp_urgency": 0.875,
+    "ramp_urgency": 0.0,
     "stack_delta": 3.0,
     "unsaid_responsibility_delta": 0.0,
     "weekly_available_hours": 6.0
   },
+  "gap_basis": [
+    {
+      "current_level": null,
+      "evidence": [
+        {
+          "level": null,
+          "level_basis": null,
+          "skill": "Kafka",
+          "source_type": "poc_brief"
+        }
+      ],
+      "reason": "Required by the assignment brief and not present in the current stack.",
+      "skill": "Kafka",
+      "sources": [
+        {
+          "path": "data/raw/profiles/resumes/EMP-3001.txt",
+          "source_type": "resume"
+        },
+        {
+          "path": "data/raw/profiles/poc_briefs/POC-3001.md",
+          "source_type": "poc_brief"
+        }
+      ],
+      "target_level": null
+    },
+    {
+      "current_level": null,
+      "evidence": [
+        {
+          "level": null,
+          "level_basis": null,
+          "skill": "Observability",
+          "source_type": "poc_brief"
+        }
+      ],
+      "reason": "Required by the assignment brief and not present in the current stack.",
+      "skill": "Observability",
+      "sources": [
+        {
+          "path": "data/raw/profiles/resumes/EMP-3001.txt",
+          "source_type": "resume"
+        },
+        {
+          "path": "data/raw/profiles/poc_briefs/POC-3001.md",
+          "source_type": "poc_brief"
+        }
+      ],
+      "target_level": null
+    },
+    {
+      "current_level": null,
+      "evidence": [
+        {
+          "level": null,
+          "level_basis": null,
+          "skill": "Streaming",
+          "source_type": "poc_brief"
+        }
+      ],
+      "reason": "Required by the assignment brief and not present in the current stack.",
+      "skill": "Streaming",
+      "sources": [
+        {
+          "path": "data/raw/profiles/resumes/EMP-3001.txt",
+          "source_type": "resume"
+        },
+        {
+          "path": "data/raw/profiles/poc_briefs/POC-3001.md",
+          "source_type": "poc_brief"
+        }
+      ],
+      "target_level": null
+    }
+  ],
   "gaps": [
     "Kafka",
-    "Streaming",
-    "Observability"
+    "Observability",
+    "Streaming"
   ],
   "journey": "poc",
   "modules": [
@@ -60,6 +134,7 @@
       "added_prerequisite": true,
       "duration_hours": 2.0,
       "end_date": "2026-12-14",
+      "matched_skills": [],
       "module_id": "M06",
       "ordinal": 1,
       "prerequisite_ids": [],
@@ -89,18 +164,21 @@
       },
       "start_date": "2026-12-14",
       "title": "Leadership Practice 06",
-      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=0.88; time-boxed critical path."
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=0.20; time-boxed critical path."
     },
     {
       "added_prerequisite": false,
       "duration_hours": 4.0,
       "end_date": "2026-12-15",
+      "matched_skills": [
+        "Kafka"
+      ],
       "module_id": "M13",
       "ordinal": 2,
       "prerequisite_ids": [
         "M06"
       ],
-      "priority": 1.75,
+      "priority": 0.4,
       "rubric": {
         "checkpoint_date": "2026-12-16",
         "criteria": [
@@ -126,18 +204,21 @@
       },
       "start_date": "2026-12-15",
       "title": "Leadership Practice 13",
-      "why": "Selected for Kafka; gap_weight=2, relevance=1.00, urgency=0.88; time-boxed critical path."
+      "why": "Selected for Kafka; gap_weight=2, relevance=1.00, urgency=0.20; time-boxed critical path."
     },
     {
       "added_prerequisite": false,
       "duration_hours": 6.0,
       "end_date": "2026-12-21",
+      "matched_skills": [
+        "Observability"
+      ],
       "module_id": "M20",
       "ordinal": 3,
       "prerequisite_ids": [
         "M13"
       ],
-      "priority": 1.75,
+      "priority": 0.4,
       "rubric": {
         "checkpoint_date": "2026-12-22",
         "criteria": [
@@ -163,12 +244,13 @@
       },
       "start_date": "2026-12-21",
       "title": "Leadership Practice 20",
-      "why": "Selected for Observability; gap_weight=2, relevance=1.00, urgency=0.88; time-boxed critical path."
+      "why": "Selected for Observability; gap_weight=2, relevance=1.00, urgency=0.20; time-boxed critical path."
     },
     {
       "added_prerequisite": true,
       "duration_hours": 3.0,
       "end_date": "2026-12-28",
+      "matched_skills": [],
       "module_id": "M07",
       "ordinal": 4,
       "prerequisite_ids": [],
@@ -198,18 +280,21 @@
       },
       "start_date": "2026-12-28",
       "title": "Communication Practice 07",
-      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=0.88; time-boxed critical path."
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=0.20; time-boxed critical path."
     },
     {
       "added_prerequisite": false,
       "duration_hours": 5.0,
       "end_date": "2027-01-04",
+      "matched_skills": [
+        "Streaming"
+      ],
       "module_id": "M14",
       "ordinal": 5,
       "prerequisite_ids": [
         "M07"
       ],
-      "priority": 1.75,
+      "priority": 0.4,
       "rubric": {
         "checkpoint_date": "2027-01-05",
         "criteria": [
@@ -235,17 +320,117 @@
       },
       "start_date": "2027-01-04",
       "title": "Communication Practice 14",
-      "why": "Selected for Streaming; gap_weight=2, relevance=1.00, urgency=0.88; time-boxed critical path."
+      "why": "Selected for Streaming; gap_weight=2, relevance=1.00, urgency=0.20; time-boxed critical path."
     }
   ],
   "plan_id": "PLAN-EMP-3001-v1",
+  "profile_evidence": {
+    "current_levels": {
+      "Communication": null,
+      "Mentoring": null,
+      "System Design": null
+    },
+    "current_skills": {
+      "Communication": null,
+      "Java": 3.0,
+      "Mentoring": null,
+      "REST APIs": null,
+      "SQL": 3.0,
+      "Spring": 3.0,
+      "System Design": null,
+      "Testing": null
+    },
+    "current_stack": [
+      "Java",
+      "SQL",
+      "Spring"
+    ],
+    "observed_skills": [
+      "Java",
+      "SQL",
+      "Spring"
+    ],
+    "skill_ratings": {
+      "Java": 4,
+      "Testing": 3
+    },
+    "source_files": [
+      {
+        "observed_at": "",
+        "path": "data/raw/profiles/employees.csv",
+        "sha256": "975e3f4c2f67a9d38fa5d5bd071e5ad3e97bd984547bd4658622763d61244bdd",
+        "source_id": "employees",
+        "source_type": "employee_roster",
+        "used_for": "employee identity and journey"
+      },
+      {
+        "observed_at": "2026-01-01",
+        "path": "data/raw/profiles/jds/JD-BACKEND_v3.json",
+        "sha256": "af6016e2c6b75c3838c90e1d52ebbb3ee39b92abc9b193975c2dc58c2a958f43",
+        "source_id": "JD-BACKEND_v3",
+        "source_type": "target_job_description",
+        "used_for": "target skills, competencies and responsibilities"
+      },
+      {
+        "observed_at": "",
+        "path": "data/raw/profiles/resumes/EMP-3001.txt",
+        "sha256": "9e086f0ce922632140aaeac75f7020f7e952d39f8ee44e61c3230718c6218cb7",
+        "source_id": "EMP-3001",
+        "source_type": "resume",
+        "used_for": "skills observed in work history"
+      },
+      {
+        "observed_at": "2026-11-20",
+        "path": "data/raw/profiles/interview_feedback/EMP-3001.json",
+        "sha256": "fb66583efb47572496d60a9c44bbf097303b67e4ea58a682fc38ad0c9016a99b",
+        "source_id": "EMP-3001",
+        "source_type": "interview_feedback",
+        "used_for": "dated ratings and improvement areas"
+      },
+      {
+        "observed_at": "",
+        "path": "data/raw/profiles/poc_briefs/POC-3001.md",
+        "sha256": "1ed2c8ef4bc857da33fe310f44835f0e5d2cf17c19727e526fa3891f5cfaa459",
+        "source_id": "POC-3001",
+        "source_type": "poc_brief",
+        "used_for": "target stack, deliverable, deadline and any stated study budget"
+      },
+      {
+        "observed_at": "",
+        "path": "data/raw/schedule/leave_shift_feed.csv",
+        "sha256": "b3056ba48ac72e2208020feaff6fce708c2eadd845c71377c157555df503bca0",
+        "source_id": "leave_shift_feed",
+        "source_type": "schedule_feed",
+        "used_for": "weekly availability and approved leave"
+      },
+      {
+        "observed_at": "",
+        "path": "data/raw/schedule/calendar_events.csv",
+        "sha256": "0a16b87f5d9089b179e1fbbcbebf42bc921c7d853c92b7272e1da95c8e6238fa",
+        "source_id": "calendar_events",
+        "source_type": "calendar_events",
+        "used_for": "known workload windows"
+      }
+    ],
+    "target_levels": {
+      "Communication": null,
+      "Mentoring": null,
+      "System Design": null
+    },
+    "target_stack": [
+      "Java",
+      "Kafka",
+      "Observability",
+      "Streaming"
+    ]
+  },
   "status": "DRAFT",
   "version": 1,
   "versions": {
-    "dataset_hash": "87e2c0f42793c1a96c88e62a9bb0fd7c4186ebade646a9355b7218fe380aa2f9",
+    "dataset_hash": "1152a79802b534e6c45440a3ef748081714148585ed97f3ebf2c051497ecd9c9",
     "feature_version": "features-v1",
     "registry_version": "1.0.0",
     "rules_version": "gate-v1",
-    "scoring_version": "rules-v1"
+    "scoring_version": "rules-v3-matched-module-coverage"
   }
 }

@@ -7,10 +7,10 @@ from ldpipe.config import ROOT,SILVER,OLTP
 from ldpipe.features.store import get_offline_features
 from ldpipe.quality.gate import assert_downstream_allowed
 from ldpipe.engine.rubrics import build_rubric
+from ldpipe.engine.skill_gaps import derive_skill_gaps
 from ldpipe.storage.vector import search_modules
 
-AS_OF=date(2026,12,14); SCORING_VERSION='rules-v1'
-GAPS={'EMP-1001':['Testing','System Design','Communication'],'EMP-2001':['Mentoring','Communication','System Design'],'EMP-3001':['Kafka','Streaming','Observability']}
+AS_OF=date(2026,12,14); SCORING_VERSION='rules-v3-matched-module-coverage'
 def _silver():
     import pyarrow.parquet as pq
     return pq.read_table(SILVER/'modules.parquet').to_pylist(),pq.read_table(SILVER/'rubrics.parquet').to_pylist(),pq.read_table(SILVER/'gate_records.parquet').to_pylist()
@@ -61,7 +61,7 @@ def generate_plan(employee_id:str)->dict[str,Any]:
     modules,templates,employees=_silver(); employee=next((r for r in employees if r.get('employee_id')==employee_id),None)
     if employee is None: raise KeyError(employee_id)
     features=get_offline_features([employee_id],AS_OF)[employee_id]
-    journey=employee.get('journey'); gaps=GAPS.get(employee_id,[]); byid={m['module_id']:m for m in modules}
+    journey=employee.get('journey'); gap_basis=derive_skill_gaps(employee); gaps=[item['skill'] for item in gap_basis]; byid={m['module_id']:m for m in modules}
     candidates=[]; retrieval_scores={}
     for gap in gaps:
         for module_id,score in search_modules(gap,top_k=len(modules)):
@@ -70,15 +70,26 @@ def generate_plan(employee_id:str)->dict[str,Any]:
         if journey not in (module.get('tracks') or []): continue
         if int(module.get('level') or 1)>5: continue
         skills=set(module.get('skills') or [])
-        lexical=len(skills & set(gaps))/max(1,len(skills)); relevance=max(lexical,retrieval_scores.get(module['module_id'],0.0))
-        if lexical==0 and relevance<0.20: continue
+        matched=skills & set(gaps)
+        # Retrieval may rank relevant content, but cannot introduce an unrelated skill.
+        if not matched: continue
+        lexical=len(matched)/max(1,len(skills)); relevance=max(lexical,retrieval_scores.get(module['module_id'],0.0))
         if relevance<=0: continue
         urgency=1.0 if journey!='poc' else max(0.2,features.get('ramp_urgency',0.0))
         gap_weight=1.0+len(skills & set(gaps))
         priority=gap_weight*relevance*urgency
         candidates.append((module,priority,relevance))
-    if journey=='poc': candidates=sorted(candidates,key=lambda x:(-x[1],x[0]['module_id']))[:3]
-    selected={m['module_id'] for m,_,_ in candidates}; priorities={m['module_id']:s for m,s,_ in candidates}
+    # Pick the highest-ranked direct module(s) needed to cover each focus skill.
+    # Avoid presenting every duplicate catalogue option as a mandatory plan step.
+    selected=set(); priorities={}; uncovered=set(gaps)
+    for module,score,_ in sorted(candidates,key=lambda x:(-x[1],x[0]['module_id'])):
+        covered=set(module.get('skills') or []) & uncovered
+        if not covered:
+            continue
+        selected.add(module['module_id']);priorities[module['module_id']]=score;uncovered-=covered
+    if journey=='poc':
+        selected_order=sorted(selected,key=lambda mid:(-priorities[mid],mid))[:3]
+        selected=set(selected_order)
     closure=_closure(selected,byid)
     for mid in closure-selected: priorities[mid]=0.0
     ordered=_topological(closure,byid,priorities)
@@ -89,10 +100,10 @@ def generate_plan(employee_id:str)->dict[str,Any]:
         module=byid[mid]; placement=timeline[mid]; end=date.fromisoformat(placement['end_date']); rubric=build_rubric(module,templates,reviewer_role,reviewer_id,end+timedelta(days=1))
         skills=set(module.get('skills') or []); matched=sorted(skills & set(gaps)); reasons=matched or ['prerequisite for selected gap module']
         why=f"Selected for {', '.join(reasons)}; gap_weight={1+len(matched)}, relevance={len(matched)/max(1,len(skills)):.2f}, urgency={1.0 if journey!='poc' else max(0.2,features.get('ramp_urgency',0.0)):.2f}; {context}."
-        modules_out.append({"module_id":mid,"title":module['title'],"ordinal":ordinal,"start_date":placement['start_date'],"end_date":placement['end_date'],"duration_hours":float(module['duration_hours']),"prerequisite_ids":module.get('prerequisites') or [],"why":why,"added_prerequisite":mid not in selected,"priority":priorities[mid],"rubric":rubric})
+        modules_out.append({"module_id":mid,"title":module['title'],"ordinal":ordinal,"start_date":placement['start_date'],"end_date":placement['end_date'],"duration_hours":float(module['duration_hours']),"prerequisite_ids":module.get('prerequisites') or [],"matched_skills":matched,"why":why,"added_prerequisite":mid not in selected,"priority":priorities[mid],"rubric":rubric})
     deferred=[]
     if journey=='poc': deferred=sorted(m['module_id'] for m in modules if journey in (m.get('tracks') or []) and m['module_id'] not in closure)
-    versions=_versions(); plan={"plan_id":f"PLAN-{employee_id}-v1","employee_id":employee_id,"journey":journey,"version":1,"status":"DRAFT","as_of":AS_OF.isoformat(),"gaps":gaps,"modules":modules_out,"deferred_modules":deferred,"features":features,"versions":versions}
+    versions=_versions(); plan={"plan_id":f"PLAN-{employee_id}-v1","employee_id":employee_id,"journey":journey,"version":1,"status":"DRAFT","as_of":AS_OF.isoformat(),"gaps":gaps,"gap_basis":gap_basis,"profile_evidence":{"observed_skills":employee.get('observed_skills',[]),"current_skills":employee.get('current_skills',{}),"skill_ratings":employee.get('skill_ratings',{}),"current_levels":employee.get('current_levels',{}),"target_levels":employee.get('target_levels',{}),"current_stack":employee.get('current_stack',[]),"target_stack":employee.get('target_stack',[]),"source_files":employee.get('source_files',[])},"modules":modules_out,"deferred_modules":deferred,"features":features,"versions":versions}
     plan['content_hash']=hashlib.sha256(json.dumps(plan,sort_keys=True,separators=(',',':')).encode()).hexdigest()
     return plan
 def save_plan(plan:dict[str,Any])->None:

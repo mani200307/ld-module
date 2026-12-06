@@ -42,7 +42,9 @@ def schedule_present(record:dict[str,Any],has_schedule:bool=True)->RuleResult:
     missing=not has_schedule or bool(record.get('missing_schedule'))
     return _r('Q_SCHEDULE_MISSING','warn' if missing else 'pass','warn','Schedule feed is missing; use flagged default capacity of 6 hours/week.' if missing else 'Schedule feed is available.','schedule' if missing else None)
 def pii_check(record:dict[str,Any])->RuleResult:
-    counts=detect(str(record))
+    # Provenance hashes are opaque digests, not source text. Scanning them can
+    # produce phone-number false positives by chance.
+    counts=detect(str({key:value for key,value in record.items() if key!='source_files'}))
     if not counts: return _r('Q_PII','pass','warn','No PII detected.')
     forbidden=any(k in record for k in ('aadhaar','pan','phone','email'))
     return _r('Q_PII','fail' if forbidden else 'warn','block' if forbidden else 'warn','PII detected in forbidden identity field.' if forbidden else 'PII found in text; it will be masked before Silver.','identity' if forbidden else 'text')

@@ -1,0 +1,573 @@
+{
+  "as_of": "2026-12-14",
+  "content_hash": "c843c11d2c9173b3f5d4a561eeaf2b353c6e89fe67bdf192ce85c0d36b0bd8ae",
+  "deferred_modules": [],
+  "employee_id": "EMP-1001",
+  "features": {
+    "capacity_ratio": 6.0,
+    "high_load_weeks": 0.0,
+    "improvement_severity": 0.6,
+    "interview_strength": 3.5,
+    "jd_semantic_similarity": 0.008591222857137483,
+    "jd_skill_coverage": 0.75,
+    "load_factor": 0.0,
+    "prerequisite_depth": 0.0,
+    "promotion_readiness_gap": 0.0,
+    "ramp_urgency": 0.0,
+    "stack_delta": 0.0,
+    "unsaid_responsibility_delta": 5.0,
+    "weekly_available_hours": 6.0
+  },
+  "gap_basis": [
+    {
+      "current_level": null,
+      "evidence": [
+        {
+          "level": 3.0,
+          "level_basis": "resume_mentioned_baseline",
+          "skill": "Spring",
+          "source_type": "resume"
+        }
+      ],
+      "reason": "Mentioned in work history, but proficiency has not been assessed.",
+      "skill": "Spring",
+      "sources": [
+        {
+          "path": "data/raw/profiles/jds/JD-BACKEND_v3.json",
+          "source_type": "target_job_description"
+        },
+        {
+          "path": "data/raw/profiles/resumes/EMP-1001.txt",
+          "source_type": "resume"
+        },
+        {
+          "path": "data/raw/profiles/interview_feedback/EMP-1001.json",
+          "source_type": "interview_feedback"
+        }
+      ],
+      "target_level": 4.0
+    },
+    {
+      "current_level": 3.0,
+      "evidence": [
+        {
+          "level": 3.0,
+          "level_basis": "resume_mentioned_baseline",
+          "skill": "Testing",
+          "source_type": "resume"
+        },
+        {
+          "level": 3.0,
+          "level_basis": null,
+          "skill": "Testing",
+          "source_type": "interview_feedback"
+        }
+      ],
+      "reason": "Interview feedback identified this as an improvement area.",
+      "skill": "Testing",
+      "sources": [
+        {
+          "path": "data/raw/profiles/jds/JD-BACKEND_v3.json",
+          "source_type": "target_job_description"
+        },
+        {
+          "path": "data/raw/profiles/interview_feedback/EMP-1001.json",
+          "source_type": "interview_feedback"
+        }
+      ],
+      "target_level": 4.0
+    }
+  ],
+  "gaps": [
+    "Spring",
+    "Testing"
+  ],
+  "journey": "onboarding",
+  "modules": [
+    {
+      "added_prerequisite": false,
+      "duration_hours": 3.0,
+      "end_date": "2026-12-14",
+      "matched_skills": [
+        "Spring"
+      ],
+      "module_id": "M02",
+      "ordinal": 1,
+      "prerequisite_ids": [],
+      "priority": 2.0,
+      "rubric": {
+        "checkpoint_date": "2026-12-15",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a cloud implementation and explain trade-offs in Cloud Practice 02",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M02",
+        "version": "v1"
+      },
+      "start_date": "2026-12-14",
+      "title": "Cloud Practice 02",
+      "why": "Selected for Spring; gap_weight=2, relevance=1.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": false,
+      "duration_hours": 6.0,
+      "end_date": "2026-12-21",
+      "matched_skills": [
+        "Testing"
+      ],
+      "module_id": "M05",
+      "ordinal": 2,
+      "prerequisite_ids": [],
+      "priority": 2.0,
+      "rubric": {
+        "checkpoint_date": "2026-12-22",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a testing implementation and explain trade-offs in Testing Practice 05",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M05",
+        "version": "v1"
+      },
+      "start_date": "2026-12-21",
+      "title": "Testing Practice 05",
+      "why": "Selected for Testing; gap_weight=2, relevance=1.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 2.0,
+      "end_date": "2026-12-28",
+      "matched_skills": [],
+      "module_id": "M01",
+      "ordinal": 3,
+      "prerequisite_ids": [],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2026-12-29",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a backend implementation and explain trade-offs in Backend Practice 01",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M01",
+        "version": "v1"
+      },
+      "start_date": "2026-12-28",
+      "title": "Backend Practice 01",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 5.0,
+      "end_date": "2027-01-25",
+      "matched_skills": [],
+      "module_id": "M04",
+      "ordinal": 4,
+      "prerequisite_ids": [],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2027-01-26",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a streaming implementation and explain trade-offs in Streaming Practice 04",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M04",
+        "version": "v1"
+      },
+      "start_date": "2026-12-29",
+      "title": "Streaming Practice 04",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 4.0,
+      "end_date": "2027-02-15",
+      "matched_skills": [],
+      "module_id": "M08",
+      "ordinal": 5,
+      "prerequisite_ids": [
+        "M01"
+      ],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2027-02-16",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a backend implementation and explain trade-offs in Backend Practice 08",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M08",
+        "version": "v1"
+      },
+      "start_date": "2027-01-26",
+      "title": "Backend Practice 08",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 2.0,
+      "end_date": "2027-03-01",
+      "matched_skills": [],
+      "module_id": "M11",
+      "ordinal": 6,
+      "prerequisite_ids": [
+        "M04"
+      ],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2027-03-02",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a streaming implementation and explain trade-offs in Streaming Practice 11",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M11",
+        "version": "v1"
+      },
+      "start_date": "2027-02-16",
+      "title": "Streaming Practice 11",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 6.0,
+      "end_date": "2027-03-29",
+      "matched_skills": [],
+      "module_id": "M15",
+      "ordinal": 7,
+      "prerequisite_ids": [
+        "M08"
+      ],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2027-03-30",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a backend implementation and explain trade-offs in Backend Practice 15",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M15",
+        "version": "v1"
+      },
+      "start_date": "2027-03-02",
+      "title": "Backend Practice 15",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": false,
+      "duration_hours": 3.0,
+      "end_date": "2027-04-12",
+      "matched_skills": [
+        "Spring"
+      ],
+      "module_id": "M22",
+      "ordinal": 8,
+      "prerequisite_ids": [
+        "M15",
+        "M08"
+      ],
+      "priority": 2.0,
+      "rubric": {
+        "checkpoint_date": "2027-04-13",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a backend implementation and explain trade-offs in Backend Practice 22",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M22",
+        "version": "v1"
+      },
+      "start_date": "2027-03-30",
+      "title": "Backend Practice 22",
+      "why": "Selected for Spring; gap_weight=2, relevance=1.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": true,
+      "duration_hours": 4.0,
+      "end_date": "2027-05-03",
+      "matched_skills": [],
+      "module_id": "M18",
+      "ordinal": 9,
+      "prerequisite_ids": [
+        "M11"
+      ],
+      "priority": 0.0,
+      "rubric": {
+        "checkpoint_date": "2027-05-04",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a streaming implementation and explain trade-offs in Streaming Practice 18",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M18",
+        "version": "v1"
+      },
+      "start_date": "2027-04-13",
+      "title": "Streaming Practice 18",
+      "why": "Selected for prerequisite for selected gap module; gap_weight=1, relevance=0.00, urgency=1.00; first 90 days."
+    },
+    {
+      "added_prerequisite": false,
+      "duration_hours": 6.0,
+      "end_date": "2027-05-31",
+      "matched_skills": [
+        "Testing"
+      ],
+      "module_id": "M25",
+      "ordinal": 10,
+      "prerequisite_ids": [
+        "M18",
+        "M11"
+      ],
+      "priority": 2.0,
+      "rubric": {
+        "checkpoint_date": "2027-06-01",
+        "criteria": [
+          {
+            "name": "correctness",
+            "weight": 0.6
+          },
+          {
+            "name": "explanation",
+            "weight": 0.4
+          }
+        ],
+        "evidence_required": [
+          "working artifact or demo",
+          "reviewer scorecard"
+        ],
+        "hands_on_task": "Complete a streaming implementation and explain trade-offs in Streaming Practice 25",
+        "pass_threshold": 0.7,
+        "reviewer_id": "MGR-001",
+        "reviewer_role": "Manager",
+        "rubric_id": "R-M25",
+        "version": "v1"
+      },
+      "start_date": "2027-05-04",
+      "title": "Streaming Practice 25",
+      "why": "Selected for Testing; gap_weight=2, relevance=1.00, urgency=1.00; first 90 days."
+    }
+  ],
+  "plan_id": "PLAN-EMP-1001-v35",
+  "profile_evidence": {
+    "current_levels": {
+      "Communication": null,
+      "Mentoring": null,
+      "System Design": null
+    },
+    "current_skills": {
+      "Communication": null,
+      "Java": 3.0,
+      "Mentoring": null,
+      "REST APIs": 3.0,
+      "SQL": 3.0,
+      "Spring": 3.0,
+      "System Design": null,
+      "Testing": 3.0
+    },
+    "current_stack": [],
+    "observed_skills": [
+      "Java",
+      "REST APIs",
+      "SQL",
+      "Spring",
+      "Testing"
+    ],
+    "skill_ratings": {
+      "Java": 4,
+      "Testing": 3
+    },
+    "source_files": [
+      {
+        "observed_at": "",
+        "path": "data/raw/profiles/employees.csv",
+        "sha256": "975e3f4c2f67a9d38fa5d5bd071e5ad3e97bd984547bd4658622763d61244bdd",
+        "source_id": "employees",
+        "source_type": "employee_roster",
+        "used_for": "employee identity and journey"
+      },
+      {
+        "observed_at": "",
+        "path": "data/raw/profiles/jds/JD-BACKEND_v3.json",
+        "sha256": "af6016e2c6b75c3838c90e1d52ebbb3ee39b92abc9b193975c2dc58c2a958f43",
+        "source_id": "JD-BACKEND_v3",
+        "source_type": "target_job_description",
+        "used_for": "target skills, competencies and responsibilities"
+      },
+      {
+        "observed_at": "",
+        "path": "data/raw/profiles/resumes/EMP-1001.txt",
+        "sha256": "9099b30060dd07d655964589d49d88d211911f0d94b1cacf910bb015917b58e6",
+        "source_id": "EMP-1001",
+        "source_type": "resume",
+        "used_for": "skills observed in work history"
+      },
+      {
+        "observed_at": "",
+        "path": "data/raw/profiles/interview_feedback/EMP-1001.json",
+        "sha256": "292faa2088ef597480ac49ce7d2921ee2a27a767fee2ad731c5588aeddc10ad9",
+        "source_id": "EMP-1001",
+        "source_type": "interview_feedback",
+        "used_for": "dated ratings and improvement areas"
+      },
+      {
+        "observed_at": "",
+        "path": "data/raw/profiles/week1_notes/EMP-1001.txt",
+        "sha256": "[PHONE_MASKED]a0442d3ca56ad84ed6cc240285a9feddc5bcef0ceb8f294a593adc",
+        "source_id": "EMP-1001",
+        "source_type": "week1_notes",
+        "used_for": "new-hire responsibilities"
+      },
+      {
+        "observed_at": "",
+        "path": "data/raw/schedule/leave_shift_feed.csv",
+        "sha256": "b3056ba48ac72e2208020feaff6fce708c2eadd845c71377c157555df503bca0",
+        "source_id": "leave_shift_feed",
+        "source_type": "schedule_feed",
+        "used_for": "weekly availability and approved leave"
+      },
+      {
+        "observed_at": "",
+        "path": "data/raw/schedule/calendar_events.csv",
+        "sha256": "0a16b87f5d9089b179e1fbbcbebf42bc921c7d853c92b7272e1da95c8e6238fa",
+        "source_id": "calendar_events",
+        "source_type": "calendar_events",
+        "used_for": "known workload windows"
+      }
+    ],
+    "target_levels": {
+      "Communication": null,
+      "Mentoring": null,
+      "System Design": null
+    },
+    "target_stack": []
+  },
+  "status": "DRAFT",
+  "version": 35,
+  "versions": {
+    "dataset_hash": "2b8640867c58146ff5cdb1a8412049e501cf2486117d2908d0f0e4658d4acf20",
+    "feature_version": "features-v1",
+    "registry_version": "1.0.0",
+    "rules_version": "gate-v1",
+    "scoring_version": "rules-v2-evidence-gaps"
+  }
+}

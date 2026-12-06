@@ -1,0 +1,66 @@
+{
+  "code_commit": "d19933f003d444fe9a3496daa729188911a321fb",
+  "config_hash": "645f3ec792078d6e21943f087cc95832d290b4c58cd98e1d5c6f8cea316cb3c7",
+  "dataset_hash": "dbf34969976e5565a068aaace078f922a4fad11cc2ca55a620e3a19eacea4b77",
+  "feature_registry_version": "1.0.0",
+  "finished_at": "2026-12-05T14:36:40.638774+00:00",
+  "only_employee": null,
+  "plan_hashes": {
+    "EMP-1001": "a8ffd3d7f99094b2acaf3ad8b2af4fdd2d8f90423ffdda4a3ec7a3bc2cd4cba7",
+    "EMP-2001": "237d61eaea89422a6cbd8b6d512873b3a6cb828dfc980821873ae2ef4583e72a",
+    "EMP-3001": "636d558751e31c4f04fba0b9ebc2889a8f200da2d233f1db0c52e2aa6ba5023c"
+  },
+  "prompt_version": "deterministic-v1",
+  "rules_version": "gate-v1",
+  "run_id": "fail-once-ea7ff7",
+  "scoring_version": "rules-v1",
+  "stages": {
+    "feature_store": {
+      "attempts": 2,
+      "duration_ms": 437.695,
+      "feature_hash": "896eb0567a4dd518828b7321b79b11bc7dd9b5e1f344f4cf12eea058746aceda",
+      "record_count": 42,
+      "status": "success"
+    },
+    "ingest": {
+      "attempts": 1,
+      "counts": {
+        "adhoc": 9,
+        "catalogues": 2,
+        "profiles": 25,
+        "schedule": 5
+      },
+      "duration_ms": 74.033,
+      "record_count": 41,
+      "status": "success",
+      "vector_backend": "chromadb"
+    },
+    "plan_and_evaluation": {
+      "attempts": 1,
+      "duration_ms": 79.686,
+      "plan_hashes": {
+        "EMP-1001": "a8ffd3d7f99094b2acaf3ad8b2af4fdd2d8f90423ffdda4a3ec7a3bc2cd4cba7",
+        "EMP-2001": "237d61eaea89422a6cbd8b6d512873b3a6cb828dfc980821873ae2ef4583e72a",
+        "EMP-3001": "636d558751e31c4f04fba0b9ebc2889a8f200da2d233f1db0c52e2aa6ba5023c"
+      },
+      "record_count": 3,
+      "status": "success"
+    },
+    "quality_gate": {
+      "attempts": 1,
+      "duration_ms": 73.663,
+      "passed": 40,
+      "quarantined": 4,
+      "record_count": 46,
+      "status": "success",
+      "warned": 2
+    },
+    "schedule_event_listener": {
+      "attempts": 1,
+      "duration_ms": 0.298,
+      "record_count": 0,
+      "status": "success"
+    }
+  },
+  "started_at": "2026-12-05T14:36:39.898558+00:00"
+}

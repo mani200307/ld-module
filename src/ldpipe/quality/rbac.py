@@ -1,9 +1,9 @@
 """Role-scoped dataset views with access audit records."""
-import json,sqlite3
+import csv,json,sqlite3
 from datetime import datetime,timezone
 from pathlib import Path
 from typing import Any
-from ldpipe.config import OLTP
+from ldpipe.config import OLTP,RAW
 
 DENY={
  'sme_assessor':{'interview_notes','promotion_committee_inputs','appraisals','calendar_details'},
@@ -13,9 +13,18 @@ DENY={
  'promotion_committee':{'interview_notes','calendar_details'},
  'admin':set(),
 }
-def get_view(role:str,dataset:list[dict[str,Any]],employee_id:str,*,data_class:str='plans',actor_id:str='demo-user')->list[dict[str,Any]]:
+def manager_team_ids(manager_id:str)->set[str]:
+    """Return the synthetic employee IDs assigned to a manager in the roster."""
+    path=RAW/'profiles/employees.csv'
+    if not path.exists():return set()
+    with path.open(encoding='utf-8',newline='') as stream:
+        return {row['employee_id'] for row in csv.DictReader(stream) if row.get('manager_id')==manager_id}
+
+def get_view(role:str,dataset:list[dict[str,Any]],employee_id:str,*,data_class:str='plans',actor_id:str='demo-user',manager_id:str|None=None,employee_actor_id:str|None=None)->list[dict[str,Any]]:
     if role not in DENY: raise PermissionError('Unknown role')
     denied=data_class in DENY[role]
+    if role=='manager' and manager_id is not None and employee_id not in manager_team_ids(manager_id):denied=True
+    if role=='employee' and employee_actor_id is not None and employee_actor_id!=employee_id:denied=True
     visible=[] if denied else [dict(r) for r in dataset if r.get('employee_id') in (None,employee_id)]
     if not denied and role=='sme_assessor':
         for row in visible:

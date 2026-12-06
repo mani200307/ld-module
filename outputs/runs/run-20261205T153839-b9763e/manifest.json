@@ -1,0 +1,19 @@
+{
+  "code_commit": "d19933f003d444fe9a3496daa729188911a321fb",
+  "config_hash": "59f9d548b6a73fa42dad926e3ccf8cb68b062cdb628415ca2da4b28a811cfbf0",
+  "dataset_hash": "fa08f6a319ead38dad5d64c0d44dcafdcce95a97c364b3e5dee30e8b55678ec9",
+  "feature_registry_version": "1.0.0",
+  "only_employee": null,
+  "prompt_version": "deterministic-v1",
+  "rules_version": "gate-v1",
+  "run_id": "run-20261205T153839-b9763e",
+  "scoring_version": "rules-v1",
+  "stages": {
+    "ingest": {
+      "attempts": 1,
+      "error": "An instance of Chroma already exists for /Users/manikandant/Documents/AAS/Assignment_1/data/vector/chroma with different settings",
+      "status": "failed"
+    }
+  },
+  "started_at": "2026-12-05T15:38:39.515446+00:00"
+}

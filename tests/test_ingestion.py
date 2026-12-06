@@ -6,6 +6,7 @@ sys.path.insert(0,str(ROOT/'src'))
 from ldpipe.ingestion.retry import retry
 from ldpipe.ingestion.parsers import load_taxonomy,parse_text
 from ldpipe.storage.bronze import ingest_file
+from ldpipe.storage.vector import _chroma_client
 
 def test_retry_then_success_and_exhaustion():
     attempts=[]
@@ -30,3 +31,7 @@ def test_case_one_parser_reconciliation():
     relations={r['relation'] for r in rows}
     assert {'covered','new_unsaid','conflicting'} <= relations
     assert all(r['span']['end']>r['span']['start'] and r['confidence'] for r in rows)
+
+def test_local_vector_client_disables_product_telemetry(tmp_path):
+    client=_chroma_client(tmp_path/'vector')
+    assert client._server._system.settings.anonymized_telemetry is False

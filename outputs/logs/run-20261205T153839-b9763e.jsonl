@@ -1,0 +1,2 @@
+{"details": {"attempt": 1}, "duration_ms": 0, "event": "start", "record_id": null, "run_id": "run-20261205T153839-b9763e", "stage": "ingest", "status": "running", "ts": "2026-12-05T15:38:39.633532+00:00"}
+{"details": {"attempt": 1, "error": "An instance of Chroma already exists for /Users/manikandant/Documents/AAS/Assignment_1/data/vector/chroma with different settings", "error_class": "ValueError"}, "duration_ms": 3, "event": "failure", "record_id": null, "run_id": "run-20261205T153839-b9763e", "stage": "ingest", "status": "failed", "ts": "2026-12-05T15:38:39.636982+00:00"}

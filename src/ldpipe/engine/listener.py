@@ -6,11 +6,12 @@ from ldpipe.config import ROOT,OLTP
 from ldpipe.engine.events import pending_events,mark_event
 from ldpipe.engine.scheduler import recalculate
 from ldpipe.engine.diff import rollback_snapshot
+from ldpipe.engine.plan_store import latest_plan_path
 
 def _load_current(employee_id:str)->dict:
-    paths=sorted((ROOT/'outputs/plans').glob(f'{employee_id}_v*.json'))
-    if not paths: raise FileNotFoundError(f'No plan for {employee_id}')
-    return json.loads(paths[-1].read_text())
+    path=latest_plan_path(employee_id)
+    if not path: raise FileNotFoundError(f'No plan for {employee_id}')
+    return json.loads(path.read_text())
 def _next_version(employee_id:str)->int:
     with sqlite3.connect(OLTP) as con:
         try: row=con.execute('SELECT MAX(version) FROM plans WHERE employee_id=?',(employee_id,)).fetchone()

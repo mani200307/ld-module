@@ -23,9 +23,11 @@ flowchart LR
   O --> P
   P --> T[Schedule engine]
   T --> L[(SQLite OLTP: plans, events, approvals)]
-  L --> U[Streamlit review console]
+  L --> U[Prompt 10 review console]
+  L --> H[Employee and manager Learning Hub]
   X[Orchestration, versions, logs, monitoring] -. covers .-> A
   X -. covers .-> U
+  X -. shared services .-> H
 ```
 
 ```mermaid
@@ -112,6 +114,7 @@ Files under `data/silver/`; all include `record_id:string`, `source_id:string`, 
 | `roles.parquet` | `role_id:string`, `version:string`, `responsibilities:list<string>`, `skills:list<struct<skill:string,required_level:int>>` |
 | `feedback.parquet` | `employee_id:string`, `kind:string`, `observed_at:date`, `strengths:list<string>`, `improvements:list<string>`, `competency_scores:map<string,float64>`, `text_masked:string` |
 | `documents.parquet` | `employee_id:string`, `doc_type:string`, `text_masked:string`, `items:list<struct<item:string,relation:string,source_id:string,doc_version:string,span:string,extractor_version:string,confidence:float64>>` |
+| `gate_records.parquet` | `employee_id:string`, `journey:string`, `jd_version:string`, `observed_skills:list<string>`, `current_skills:map<string,float64>` (feature proxy only; not a proficiency assessment), `skill_ratings:map<string,float64>`, `required_skills:map<string,float64>`, `competency_matrix:map<string,float64>`, `current_levels:map<string,float64>`, `target_levels:map<string,float64>`, `improvement_areas:list<struct<skill:string,severity:float64>>`, `skill_evidence:list<struct<skill:string,source_type:string,level:float64,level_basis:string>>`, `source_files:list<struct<source_type:string,source_id:string,path:string,sha256:string,observed_at:string,used_for:string>>`, `current_stack:list<string>`, `target_stack:list<string>`, `required_learning_hours:float64`, `days_until_deadline:int64`, schedule inputs and gate results |
 | `modules.parquet` | `module_id:string`, `title:string`, `skills:list<string>`, `duration_hours:float64`, `prerequisites:list<string>`, `version:string` |
 | `rubrics.parquet` | `rubric_id:string`, `module_id:string`, `version:string`, `task:string`, `criteria:list<struct<name:string,weight:float64>>`, `pass_threshold:float64`, `reviewer_role:string`, `evidence_required:list<string>` |
 | `capacity.parquet` | `employee_id:string`, `week_start:date`, `available_hours:float64`, `shift_pattern:string`, `leave_hours:float64`, `high_load:bool` |
@@ -249,7 +252,7 @@ API contract: `compute_features(employee_id: str, as_of: date, source_snapshot: 
 
 ## 9. Skew, leakage and fairness controls
 
-Skew: one pure transform module is used by DuckDB history and SQLite serving writers; parity test covers every registry feature and case at `1e-9`. Leakage: only source columns allowlisted by the feature input schema; deny `promotion_outcome`, `post_training_score`, `final_rating_after_as_of`, and any observation after `as_of`; test injects each forbidden field and expects `LeakageError`. Fairness: shift/leave fields feed capacity transforms only; paired records with equal skill evidence and different shift/leave must have identical fitment/readiness/relevance; report parity by regular vs rotational shift and approved leave vs none, target 0.95–1.05 when group denominator is nonzero. Capacity can change dates only.
+Skew: one pure transform module is used by DuckDB history and SQLite serving writers; parity test covers every registry feature and case at `1e-9`. Leakage: only source columns allowlisted by the feature input schema; deny `promotion_outcome`, `post_training_score`, `final_rating_after_as_of`, and any observation after `as_of`; test injects each forbidden field and expects `LeakageError`. Fairness: shift/leave fields feed capacity transforms only; paired records with equal skill evidence and different shift/leave must have identical fitment/readiness/relevance. The fairness report pairs every profile with each shift/leave label because raw roster group means are confounded by the deliberately different synthetic journeys and skills. Capacity can change dates only.
 
 ## 10. Plan engine
 
@@ -263,7 +266,7 @@ timeline = capacity_schedule(ordered, weekly_available_hours, blocked_windows)
 attach rubric template per module; create plan with status DRAFT and lineage
 ```
 
-Onboarding emphasizes JD coverage, interview improvement and Week-1 deltas; promotion emphasizes target competency gaps and dated appraisal/360 evidence; PoC emphasizes stack delta, deadline urgency and time-boxed scope, moving unfeasible optional modules to a visible deferred list. No final promotion/probation decision is produced. Persist to OLTP and export `outputs/plans/<employee_id>_v<version>.json` and `.md`. Stable tie-break and fixed scoring version ensure determinism.
+Onboarding emphasizes JD coverage, interview improvement and Week-1 deltas; promotion emphasizes target competency gaps and dated appraisal/360 evidence; PoC emphasizes stack delta, deadline urgency and time-boxed scope, moving unfeasible optional modules to a visible deferred list. Each derived gap stores a reason, evidence and source references. Resume mentions indicate exposure and are not treated as validated proficiency levels for plan gap assessment. Vector retrieval may rank modules that directly match a derived gap, but cannot add an unrelated skill; prerequisite modules are added recursively and identified as prerequisites. No final promotion/probation decision is produced. Persist to OLTP and export `outputs/plans/<employee_id>_v<version>.json` and `.md`. Stable tie-break and fixed scoring version ensure determinism.
 
 ## 11. Evaluation rubric model
 
@@ -345,6 +348,12 @@ At least five distinct malformed conditions: absent JD version, PII in forbidden
 | ADR-007 | In-repo DAG and polling listener: observable and easy to demo; no distributed scheduler/broker. |
 | ADR-008 | Human approval and explicit DRAFT status: protects consequential decisions; adds review latency by design. |
 | ADR-009 | Synthetic data only: safe and repeatable; cannot establish real-world validity or fairness. |
+
+## 18. User-facing application surfaces
+
+`make app` launches `app/streamlit_app.py`, the Prompt 10 review console. Its eight pages are Overview, People and catalogue, Data and quality gates, Features, Plan and evaluation, Schedule simulator, Governance, and Monitoring. People and catalogue shows roster and Silver snapshots, masked raw-source previews, provenance hashes, derived skill gaps, selected modules, and the preloaded taxonomy/catalogue. The pages render existing pipeline, quality, feature, planning, scheduler, governance, versioning, and monitoring outputs; review decisions use `ldpipe.orchestration.reviews.record_decision` and the SQLite `approvals` table. The walkthrough sequence is maintained in `README.md` under `Demo path`.
+
+`make portal` launches root-level `portal_app.py`, a separate employee and manager experience over the same repository data root, roster, Silver records, plan files, RBAC views, review service, scheduler, and event listener. Its root-level entry point keeps Streamlit from discovering the review console's adjacent `app/pages/` modules as portal navigation. Employee view is scoped to the selected synthetic employee and shows their plan, review status, evaluation tasks, and schedule. Manager view is scoped to direct reports in the roster and offers plan decisions through the shared approval service plus previews and versioned updates for capacity changes, leave/absence, delivery crunches, and travel. Approval requires manager acknowledgment of employee context/source records, evidence-based skill focus, and module matches/prerequisites/schedule/rubrics. The persona selector supports local demonstration; this prototype has no authentication or identity provider.
 
 ## Assumptions
 

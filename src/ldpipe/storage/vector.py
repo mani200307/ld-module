@@ -20,11 +20,17 @@ class MiniLMEmbedder:
 def get_embedder()->Embedder:
     try: return MiniLMEmbedder()
     except (ImportError, OSError, RuntimeError): return TfidfEmbedder()
+
+def _chroma_client(path:Path):
+    """Create a local Chroma client with product telemetry disabled."""
+    import chromadb
+    from chromadb.config import Settings
+    return chromadb.PersistentClient(path=str(path),settings=Settings(anonymized_telemetry=False))
+
 def init_store(path:Path=VECTOR)->str:
     path.mkdir(parents=True,exist_ok=True)
     try:
-        import chromadb
-        client=chromadb.PersistentClient(path=str(path))
+        client=_chroma_client(path)
         for name in ('jd_chunks','rubric_chunks','poc_guide_chunks','module_chunks'): client.get_or_create_collection(name)
         return 'chromadb'
     except ImportError:
@@ -35,8 +41,7 @@ def init_store(path:Path=VECTOR)->str:
         return 'tfidf-json-fallback'
 def add_document(collection:str,doc_id:str,text:str,metadata:dict,path:Path=VECTOR)->None:
     try:
-        import chromadb
-        c=chromadb.PersistentClient(path=str(path)).get_or_create_collection(collection)
+        c=_chroma_client(path).get_or_create_collection(collection)
         c.upsert(ids=[doc_id],documents=[text],metadatas=[metadata])
     except ImportError:
         p=path/f'{collection}.json'; rows=json.loads(p.read_text()) if p.exists() else []
@@ -57,8 +62,7 @@ def index_module_documents(modules:list[dict],path:Path=VECTOR)->None:
     metadata=[{"source_id":m['module_id'],"source_type":"module","employee_id":"","role_id":"","version":m['version'],"effective_date":"2026-01-01","chunk_index":i,"purpose_tag":"learning_plan","extractor_version":"catalogue-v1"} for i,m in enumerate(modules)]
     (path/'module_vocab.json').write_text(json.dumps({"vocabulary":vocab,"document_frequency":df,"count":len(modules)},sort_keys=True)+'\n')
     try:
-        import chromadb
-        client=chromadb.PersistentClient(path=str(path)); collection=client.get_or_create_collection('module_chunks')
+        client=_chroma_client(path); collection=client.get_or_create_collection('module_chunks')
         # Re-index atomically at catalogue refresh; IDs are stable module IDs.
         if modules:
             collection.upsert(ids=[m['module_id'] for m in modules],documents=docs,embeddings=vectors,metadatas=metadata)
@@ -70,8 +74,7 @@ def search_modules(query:str,top_k:int=10,path:Path=VECTOR)->list[tuple[str,floa
     index=json.loads((path/'module_vocab.json').read_text()); vocab=index['vocabulary']; df=index['document_frequency']; qtokens=_tokens(query); counts=Counter(qtokens)
     q=[counts[t]*math.log((index['count']+1)/(df[t]+1)) for t in vocab]; norm=math.sqrt(sum(x*x for x in q)) or 1.0; q=[x/norm for x in q]
     try:
-        import chromadb
-        c=chromadb.PersistentClient(path=str(path)).get_collection('module_chunks')
+        c=_chroma_client(path).get_collection('module_chunks')
         result=c.query(query_embeddings=[q],n_results=top_k,include=['distances'])
         return [(mid,1.0-dist) for mid,dist in zip(result['ids'][0],result['distances'][0])]
     except (ImportError, Exception):

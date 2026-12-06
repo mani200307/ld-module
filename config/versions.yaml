@@ -1,6 +1,6 @@
 rules: gate-v1
 taxonomy: taxonomy-v1
-scoring: rules-v1
+scoring: rules-v3-matched-module-coverage
 prompts: deterministic-v1
 feature_registry: "1.0.0"
 schema: "1.0.0"

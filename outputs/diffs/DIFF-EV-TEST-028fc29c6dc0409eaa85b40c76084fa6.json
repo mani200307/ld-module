@@ -1,0 +1,170 @@
+{
+  "capacity_after": 1.5,
+  "capacity_before": 6.0,
+  "changes": [
+    {
+      "field": "start_date",
+      "module_id": "M04",
+      "new_value": "2026-12-29",
+      "old_value": "2027-01-04",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M04",
+      "new_value": "2027-01-25",
+      "old_value": "2027-01-04",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M04",
+      "new_value": "2027-01-26",
+      "old_value": "2027-01-05",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M08",
+      "new_value": "2027-01-26",
+      "old_value": "2027-01-11",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M08",
+      "new_value": "2027-02-15",
+      "old_value": "2027-01-11",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M08",
+      "new_value": "2027-02-16",
+      "old_value": "2027-01-12",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M11",
+      "new_value": "2027-02-16",
+      "old_value": "2027-01-11",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M11",
+      "new_value": "2027-03-01",
+      "old_value": "2027-01-11",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M11",
+      "new_value": "2027-03-02",
+      "old_value": "2027-01-12",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M15",
+      "new_value": "2027-03-02",
+      "old_value": "2027-01-18",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M15",
+      "new_value": "2027-03-29",
+      "old_value": "2027-01-18",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M15",
+      "new_value": "2027-03-30",
+      "old_value": "2027-01-19",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M18",
+      "new_value": "2027-04-13",
+      "old_value": "2027-02-01",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M18",
+      "new_value": "2027-05-03",
+      "old_value": "2027-02-01",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M18",
+      "new_value": "2027-05-04",
+      "old_value": "2027-02-02",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M22",
+      "new_value": "2027-03-30",
+      "old_value": "2027-01-25",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M22",
+      "new_value": "2027-04-12",
+      "old_value": "2027-01-25",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M22",
+      "new_value": "2027-04-13",
+      "old_value": "2027-01-26",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "start_date",
+      "module_id": "M25",
+      "new_value": "2027-05-04",
+      "old_value": "2027-02-08",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "end_date",
+      "module_id": "M25",
+      "new_value": "2027-05-31",
+      "old_value": "2027-02-08",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    },
+    {
+      "field": "checkpoint_date",
+      "module_id": "M25",
+      "new_value": "2027-06-01",
+      "old_value": "2027-02-09",
+      "reason": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6"
+    }
+  ],
+  "content_hash": "c59f142caeb43bf4dab3b164aeb0e385908e944d3590f8c93c1577a480f6a7d2",
+  "diff_id": "DIFF-EV-TEST-028fc29c6dc0409eaa85b40c76084fa6",
+  "employee_id": "EMP-1001",
+  "event_id": "EV-TEST-028fc29c6dc0409eaa85b40c76084fa6",
+  "from_version": 36,
+  "latency_ms": 1.515,
+  "modules_deferred": [],
+  "plan_id": "PLAN-EMP-1001-v37",
+  "status": "DRAFT",
+  "to_version": 37,
+  "versions": {
+    "dataset_hash": "2b8640867c58146ff5cdb1a8412049e501cf2486117d2908d0f0e4658d4acf20",
+    "feature_version": "features-v1",
+    "registry_version": "1.0.0",
+    "rules_version": "gate-v1",
+    "scoring_version": "rules-v2-evidence-gaps"
+  }
+}

@@ -123,7 +123,7 @@ def generate() -> None:
     write_csv(LABELS / "post_training_scores.csv", [{"employee_id": e, "observed_at": "2027-03-01", "skill": "Java", "score": 0.82} for e in ("EMP-1001", "EMP-2001", "EMP-3001")], ["employee_id", "observed_at", "skill", "score"])
     write_json(LABELS / "expected_gaps.json", {"EMP-1001": ["Testing", "System Design", "Communication"], "EMP-2001": ["Mentoring", "Communication"], "EMP-3001": ["Kafka", "Streaming", "Observability"]})
     (ROOT / "config").mkdir(exist_ok=True)
-    taxonomy = "skills:\n" + "".join(f"  {json.dumps(s)}: [{json.dumps(s.lower())}]\n" for s in skills)
+    taxonomy = "resume_mentioned_baseline_level: 3\nskills:\n" + "".join(f"  {json.dumps(s)}: [{json.dumps(s.lower())}]\n" for s in skills)
     (ROOT / "config/skills_taxonomy.yaml").write_text(taxonomy, encoding="utf-8")
     # Manifest includes raw and labels, with labels explicitly segregated.
     entries = []

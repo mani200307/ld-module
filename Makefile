@@ -1,4 +1,4 @@
-.PHONY: data test setup ingest pipeline event drift-demo
+.PHONY: data test setup ingest pipeline event drift-demo app portal
 PYTHON := $(if $(wildcard .venv/bin/python),.venv/bin/python,python3)
 
 data:
@@ -22,3 +22,9 @@ event:
 
 drift-demo:
 	PYTHONPATH=src $(PYTHON) scripts/drift_demo.py
+
+app:
+	PYTHONPATH=src:. $(PYTHON) -m streamlit run app/streamlit_app.py --server.address=127.0.0.1 --server.port=8501
+
+portal:
+	PYTHONPATH=src:. $(PYTHON) -m streamlit run portal_app.py --server.address=127.0.0.1 --server.port=8502

@@ -32,6 +32,16 @@ def test_journeys_differ_and_poc_is_short():
     assert len(plans[2]['modules'])<=6
     assert len(plans[2]['deferred_modules'])>=20
 
+def test_plan_basis_is_evidence_linked_and_each_module_matches_a_gap_or_prerequisite():
+    for employee_id in ('EMP-1001','EMP-2001','EMP-3001'):
+        plan=generate_plan(employee_id)
+        assert plan['gap_basis']
+        assert all(item['sources'] for item in plan['gap_basis'])
+        assert all(module['matched_skills'] or module['added_prerequisite'] for module in plan['modules'])
+        assert all(set(module['matched_skills'])<=set(plan['gaps']) for module in plan['modules'])
+    onboarding=generate_plan('EMP-1001')
+    assert all(item['current_level'] is None for item in onboarding['gap_basis'] if 'resume' in item['reason'].lower() or 'work history' in item['reason'].lower())
+
 def test_deterministic_and_quarantine_blocked():
     a=generate_plan('EMP-1001');b=generate_plan('EMP-1001');assert a['content_hash']==b['content_hash']
     with pytest.raises(PermissionError): generate_plan('EMP-9001')

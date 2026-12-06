@@ -5,6 +5,7 @@ from pathlib import Path
 from ldpipe.config import ROOT,OLTP,SILVER,OLAP,VECTOR
 from ldpipe.quality.pii import detect
 from ldpipe.quality.rbac import data_access_report
+from ldpipe.storage.vector import _chroma_client
 
 def erase_employee(employee_id:str)->dict[str,int]:
     removed={"silver":0,"olap":0,"vector":0,"oltp":0}
@@ -23,8 +24,7 @@ def erase_employee(employee_id:str)->dict[str,int]:
                 except Exception: pass
     except ImportError: pass
     try:
-        import chromadb
-        client=chromadb.PersistentClient(path=str(VECTOR))
+        client=_chroma_client(VECTOR)
         for name in ('jd_chunks','rubric_chunks','poc_guide_chunks'):
             c=client.get_or_create_collection(name); c.delete(where={"employee_id":employee_id})
     except (ImportError, Exception):

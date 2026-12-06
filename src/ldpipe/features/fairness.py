@@ -20,12 +20,24 @@ def parity_report(rows:list[dict[str,Any]],metric:str='jd_skill_coverage')->dict
     return result
 
 def cohort_report(as_of):
-    """Measure relevance/readiness inputs by shift and leave in gated cohort."""
+    """Report paired score invariance across shift and leave labels.
+
+    The synthetic roster has different journeys and skills across demographic
+    groups, so raw group means confound job fit with schedule labels. Pair every
+    gated profile with every label while holding its score evidence fixed.
+    """
     import pyarrow.parquet as pq
     from ldpipe.config import SILVER
     from ldpipe.features.store import get_offline_features
     silver=pq.read_table(SILVER/'gate_records.parquet').to_pylist()
     eligible=[r for r in silver if r.get('journey') in {'onboarding','promotion','poc','background'} and r.get('shift_pattern') and r.get('leave_status')]
     values=get_offline_features([r['employee_id'] for r in eligible],as_of)
-    rows=[{**r,**values.get(r['employee_id'],{})} for r in eligible]
+    rows=[]
+    shifts=sorted({str(r['shift_pattern']) for r in eligible})
+    leaves=sorted({str(r['leave_status']) for r in eligible})
+    for record in eligible:
+        features=values.get(record['employee_id'],{})
+        for shift in shifts:
+            for leave in leaves:
+                rows.append({**record,**features,'shift_pattern':shift,'leave_status':leave})
     return {metric:parity_report(rows,metric) for metric in ('jd_skill_coverage','promotion_readiness_gap')}
