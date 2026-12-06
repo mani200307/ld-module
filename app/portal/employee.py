@@ -6,6 +6,7 @@ import streamlit as st
 from app.pages.common import latest_plan, run_query
 from app.portal.common import demo_employees, employee_label, page_heading, render_learning_steps, render_plan_basis, render_timeline, status_label
 from ldpipe.orchestration.pipeline import run_pipeline
+from ldpipe.quality.gate import quarantine_ids
 from ldpipe.quality.rbac import get_view
 
 
@@ -47,17 +48,24 @@ def render() -> None:
         "A clear plan for the skills you need next, shaped around your role and schedule.",
         "My learning",
     )
-    st.caption(f"{employee.get('team', 'Your team')} · {employee.get('journey', '').replace('_', ' ').title()} journey")
+    st.caption(f"{employee.get('team', 'Your team')} · {employee.get('journey', '').replace('_', ' ').title()} journey · {selected}")
 
+    if selected in quarantine_ids():
+        st.error("A data quality gate has quarantined this profile, so any earlier plan is unavailable for review. Resolve the gate issue in the data and pipeline workspace, then rerun the pipeline.")
+        return
     plan = latest_plan(selected)
     if plan is None:
-        st.markdown("### Your development plan is ready to create")
-        st.write("We’ll use your current role information and the approved learning catalogue to draft a plan for your journey.")
-        if st.button("Create my learning plan", type="primary"):
-            with st.spinner("Building your personalized plan…"):
-                run_pipeline(only_employee=selected)
-            st.rerun()
-        st.caption("Your manager reviews the draft before it becomes your active plan.")
+        journey = employee.get("journey", "")
+        if journey not in {"onboarding", "promotion", "poc"}:
+            st.info(f"This profile is in the roster as **{journey.replace('_', ' ').title() or 'Unassigned'}**. Plan preparation currently supports onboarding, promotion, and PoC journeys; this profile needs a supported journey and its source evidence before a plan can be drafted.")
+        else:
+            st.markdown("### Your development plan is ready to create")
+            st.write("We’ll use your current role information and the approved learning catalogue to draft a plan for your journey.")
+            if st.button("Create my learning plan", type="primary"):
+                with st.spinner("Building your personalized plan…"):
+                    run_pipeline(only_employee=selected)
+                st.rerun()
+            st.caption("Your manager reviews the draft before it becomes your active plan.")
         return
 
     visible = get_view(

@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-14",
-  "content_hash": "65a6e93b079dace53e24cab20f5d3b101793500aa67b7cca7da0010b090ded89",
+  "content_hash": "43a9e77a0fe757c611132d5a47b7258f033d36c942000edbbebc1fc1a3b0aef8",
   "deferred_modules": [
     "M01",
     "M02",
@@ -390,7 +390,7 @@
       {
         "observed_at": "",
         "path": "data/raw/profiles/poc_briefs/POC-3001.md",
-        "sha256": "1ed2c8ef4bc857da33fe310f44835f0e5d2cf17c19727e526fa3891f5cfaa459",
+        "sha256": "c70b1ef3e84fa714a8e18bd6743e2730814e99ab579b075cc2d408c358499749",
         "source_id": "POC-3001",
         "source_type": "poc_brief",
         "used_for": "target stack, deliverable, deadline and any stated study budget"
@@ -427,7 +427,7 @@
   "status": "DRAFT",
   "version": 1,
   "versions": {
-    "dataset_hash": "1152a79802b534e6c45440a3ef748081714148585ed97f3ebf2c051497ecd9c9",
+    "dataset_hash": "5e5f95f4407d0b3cf86b22f2658e3a311efb1a65e76fc5ff1d582c26d743d120",
     "feature_version": "features-v1",
     "registry_version": "1.0.0",
     "rules_version": "gate-v1",

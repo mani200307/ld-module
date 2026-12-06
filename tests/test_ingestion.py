@@ -7,6 +7,7 @@ from ldpipe.ingestion.retry import retry
 from ldpipe.ingestion.parsers import load_taxonomy,parse_text
 from ldpipe.storage.bronze import ingest_file
 from ldpipe.storage.vector import _chroma_client
+from ldpipe.ingestion.uploads import save_upload
 
 def test_retry_then_success_and_exhaustion():
     attempts=[]
@@ -35,3 +36,17 @@ def test_case_one_parser_reconciliation():
 def test_local_vector_client_disables_product_telemetry(tmp_path):
     client=_chroma_client(tmp_path/'vector')
     assert client._server._system.settings.anonymized_telemetry is False
+
+def test_upload_saves_synthetic_input_without_overwriting(tmp_path,monkeypatch):
+    monkeypatch.setattr('ldpipe.ingestion.uploads.RAW',tmp_path/'raw')
+    content=b'{"employee_id":"EMP-1001","text":"synthetic learning note"}'
+    first=save_upload('note.json',content,'adhoc','EMP-1001')
+    second=save_upload('note.json',content,'adhoc','EMP-1001')
+    assert first==second and first.is_file()
+    assert first.parent==tmp_path/'raw'/'adhoc'/'uploads'
+
+def test_upload_rejects_invalid_json_and_unknown_category(tmp_path,monkeypatch):
+    monkeypatch.setattr('ldpipe.ingestion.uploads.RAW',tmp_path/'raw')
+    import pytest
+    with pytest.raises(ValueError): save_upload('bad.json',b'{','adhoc')
+    with pytest.raises(ValueError): save_upload('ok.txt',b'synthetic','unknown')

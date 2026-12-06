@@ -36,3 +36,7 @@
 {"details": {"attempt": 1, "error": "fail", "error_class": "ValueError"}, "duration_ms": 0, "event": "failure", "record_id": null, "run_id": "stage-failure-check", "stage": "broken", "status": "failed", "ts": "2026-12-05T14:52:18.121751+00:00"}
 {"details": {"attempt": 1}, "duration_ms": 0, "event": "start", "record_id": null, "run_id": "stage-failure-check", "stage": "broken", "status": "running", "ts": "2026-12-05T15:10:37.231245+00:00"}
 {"details": {"attempt": 1, "error": "fail", "error_class": "ValueError"}, "duration_ms": 0, "event": "failure", "record_id": null, "run_id": "stage-failure-check", "stage": "broken", "status": "failed", "ts": "2026-12-05T15:10:37.231913+00:00"}
+{"details": {"attempt": 1}, "duration_ms": 0, "event": "start", "record_id": null, "run_id": "stage-failure-check", "stage": "broken", "status": "running", "ts": "2026-12-06T05:15:16.435100+00:00"}
+{"details": {"attempt": 1, "error": "fail", "error_class": "ValueError"}, "duration_ms": 0, "event": "failure", "record_id": null, "run_id": "stage-failure-check", "stage": "broken", "status": "failed", "ts": "2026-12-06T05:15:16.435478+00:00"}
+{"details": {"attempt": 1}, "duration_ms": 0, "event": "start", "record_id": null, "run_id": "stage-failure-check", "stage": "broken", "status": "running", "ts": "2026-12-06T05:24:09.837474+00:00"}
+{"details": {"attempt": 1, "error": "fail", "error_class": "ValueError"}, "duration_ms": 0, "event": "failure", "record_id": null, "run_id": "stage-failure-check", "stage": "broken", "status": "failed", "ts": "2026-12-06T05:24:09.838002+00:00"}

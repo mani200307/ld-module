@@ -9,9 +9,11 @@ import streamlit as st
 from app.pages.common import latest_plan
 from app.portal.common import directory, employee_label, page_heading, render_learning_steps, render_plan_basis, render_timeline, status_label
 from app.services.reviews import save_plan_decision
+from ldpipe.orchestration.pipeline import run_pipeline
 from ldpipe.engine.events import enqueue_event, mark_event
 from ldpipe.engine.listener import process_event
 from ldpipe.engine.scheduler import recalculate
+from ldpipe.quality.gate import quarantine_ids
 from ldpipe.quality.rbac import get_view, manager_team_ids
 
 
@@ -83,7 +85,11 @@ def _schedule_preview(plan: dict) -> None:
 
 def render() -> None:
     roster = directory()
-    plans_by_employee = {row["employee_id"]: latest_plan(row["employee_id"]) for row in roster}
+    quarantined = quarantine_ids()
+    plans_by_employee = {
+        row["employee_id"]: None if row["employee_id"] in quarantined else latest_plan(row["employee_id"])
+        for row in roster
+    }
     manager_ids = sorted({row.get("manager_id", "") for row in roster if row.get("manager_id")})
     if not manager_ids:
         page_heading("Team learning", "Review plans and support your team’s development.", "Manager workspace")
@@ -105,8 +111,17 @@ def render() -> None:
     queue = [
         {
             "Employee": row.get("name", row["employee_id"]),
+            "Employee ID": row["employee_id"],
             "Journey": row.get("journey", "").replace("_", " ").title(),
-            "Plan status": status_label(plans_by_employee[row["employee_id"]].get("status", "DRAFT")) if plans_by_employee.get(row["employee_id"]) else "Plan not created",
+            "Plan status": (
+                status_label(plans_by_employee[row["employee_id"]].get("status", "DRAFT"))
+                if plans_by_employee.get(row["employee_id"])
+                else "Blocked by quality gate"
+                if row["employee_id"] in quarantined
+                else "Journey not supported"
+                if row.get("journey") not in {"onboarding", "promotion", "poc"}
+                else "Draft not prepared"
+            ),
         }
         for row in reports
     ]
@@ -117,8 +132,38 @@ def render() -> None:
         else:
             st.info("No direct reports are assigned to this demo manager.")
 
+    eligible_to_prepare = [
+        row for row in reports
+        if row.get("journey") in {"onboarding", "promotion", "poc"}
+        and plans_by_employee.get(row["employee_id"]) is None
+        and row["employee_id"] not in quarantined
+    ]
+    if eligible_to_prepare:
+        with st.container(border=True):
+            st.markdown("#### Prepare a draft plan")
+            st.caption("You can start a draft for a supported team journey here. It stays in review until you check the evidence and approve it.")
+            prepare_id = st.selectbox(
+                "Team member",
+                [row["employee_id"] for row in eligible_to_prepare],
+                format_func=lambda value: employee_label(next(row for row in eligible_to_prepare if row["employee_id"] == value)),
+                key="hub_prepare_employee",
+            )
+            if st.button("Prepare draft plan", type="primary", key="hub_prepare_plan"):
+                try:
+                    with st.spinner("Running the shared pipeline and preparing a draft…"):
+                        run_pipeline(only_employee=prepare_id)
+                    st.success("Draft prepared. It is ready for your review and is not approved yet.")
+                    st.rerun()
+                except Exception as exc:
+                    st.error(f"Could not prepare the draft: {exc}")
+
     if not active_reports:
-        st.info("There are no generated learning plans for this manager’s team yet. Use the Employee workspace to create a plan for one of the synthetic journey examples.")
+        if eligible_to_prepare:
+            st.info("There are no existing plans to review yet. Prepare a draft above; it will appear here after the pipeline finishes.")
+        elif reports:
+            st.info("This team has no reviewable plans. The listed profiles are either roster-only journeys that are not supported for plan generation yet, or records blocked by a quality gate.")
+        else:
+            st.info("No direct reports are assigned to this demo manager.")
         return
 
     plan_options = [row["employee_id"] for row in active_reports]
@@ -143,7 +188,7 @@ def render() -> None:
     plan = visible[0]["plan"]
     employee = next(row for row in active_reports if row["employee_id"] == selected)
     st.subheader(f"{employee.get('name', selected)}’s development plan")
-    st.caption(f"{employee.get('team', 'Team')} · {employee.get('journey', '').replace('_', ' ').title()} · Version {plan.get('version', 1)}")
+    st.caption(f"{employee.get('team', 'Team')} · {employee.get('journey', '').replace('_', ' ').title()} · {selected} · Version {plan.get('version', 1)}")
     st.info(f"Current status: **{status_label(plan.get('status', 'DRAFT'))}**")
     if plan.get("at_risk_options"):
         st.warning("The current timeline needs a decision. Review these options with the employee.")

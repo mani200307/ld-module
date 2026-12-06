@@ -71,7 +71,14 @@ def run_pipeline(*,from_stage:str='ingest',only_employee:str|None=None,inject_fe
         if not baseline_path.exists(): _atomic_json(baseline_path,baseline)
         return {'record_count':len({r[0] for r in rows}),'feature_hash':digest}
     def plans():
-        ids=[only_employee] if only_employee else ['EMP-1001','EMP-2001','EMP-3001']; hashes=[]
+        if only_employee:
+            ids=[only_employee]
+        else:
+            import pyarrow.parquet as pq
+            from ldpipe.config import SILVER
+            employees=pq.read_table(SILVER/'gate_records.parquet').to_pylist()
+            ids=sorted({row['employee_id'] for row in employees if row.get('journey') in {'onboarding','promotion','poc'}})
+        hashes=[]
         for eid in ids:
             p=generate_plan(eid);save_plan(p);hashes.append(p['content_hash'])
         manifest['plan_hashes']={eid:h for eid,h in zip(ids,hashes)}

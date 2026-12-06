@@ -24,15 +24,12 @@ def directory() -> list[dict[str, str]]:
 
 
 def demo_employees() -> list[dict[str, str]]:
-    """Return the three synthetic journey examples for the employee preview."""
-    return [
-        row for row in directory()
-        if row.get("journey") in {"onboarding", "promotion", "poc"}
-    ]
+    """Return every roster profile for the demo identity selector."""
+    return directory()
 
 
 def employee_label(row: dict[str, str]) -> str:
-    return f"{row.get('name', row['employee_id'])} · {row.get('team', 'L&D')}"
+    return f"{row.get('name', row['employee_id'])} · {row.get('team', 'L&D')} · {row['employee_id']}"
 
 
 def status_label(status: str) -> str:

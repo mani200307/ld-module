@@ -8,7 +8,7 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT));sys.path.insert(0,str(ROOT/'src'))
 
 def test_all_app_pages_import():
-    for name in ('app.streamlit_app','app.pages.overview','app.pages.data_inventory','app.pages.quality','app.pages.features','app.pages.plans','app.pages.schedule','app.pages.governance','app.pages.monitoring'):
+    for name in ('app.streamlit_app','app.pages.overview','app.pages.intake','app.pages.data_inventory','app.pages.quality','app.pages.features','app.pages.plans','app.pages.schedule','app.pages.governance','app.pages.monitoring'):
         assert importlib.import_module(name)
     for name in ('portal_app','app.portal.employee','app.portal.manager','app.portal.common'):
         assert importlib.import_module(name)

@@ -1,0 +1,70 @@
+{
+  "code_commit": "1ed350c0e81b9f5134d73bb30fea37390fea6455",
+  "config_hash": "59f9d548b6a73fa42dad926e3ccf8cb68b062cdb628415ca2da4b28a811cfbf0",
+  "dataset_hash": "dbf34969976e5565a068aaace078f922a4fad11cc2ca55a620e3a19eacea4b77",
+  "feature_registry_version": "1.0.0",
+  "finished_at": "2026-12-06T05:24:09.329094+00:00",
+  "only_employee": null,
+  "plan_hashes": {
+    "EMP-1001": "894ff28d9029e1332e36a62f2b1980f76b7ce06e6a14ba0447b3b094e7ea11f1",
+    "EMP-2001": "fa3ad420199b7f9ebebf285c35d5261b7b735eb40304cd6bde9398270ff13534",
+    "EMP-3001": "43a9e77a0fe757c611132d5a47b7258f033d36c942000edbbebc1fc1a3b0aef8",
+    "EMP-9002": "73563591852641b05fcbb8f39346c81917744697ea23d4ec36c4d0bc5d3f9f80",
+    "EMP-9004": "112e04fa24152ca4478de2a7711217a4eb99878233a9b249a0a918dc0cdaa569"
+  },
+  "prompt_version": "deterministic-v1",
+  "rules_version": "gate-v1",
+  "run_id": "test-run-2cc0bc",
+  "scoring_version": "rules-v1",
+  "stages": {
+    "feature_store": {
+      "attempts": 1,
+      "duration_ms": 275.922,
+      "feature_hash": "80073da849ade1a0555ab1746ac800e75a49fa74115e3bb2e0d8765ebf3db786",
+      "record_count": 42,
+      "status": "success"
+    },
+    "ingest": {
+      "attempts": 1,
+      "counts": {
+        "adhoc": 9,
+        "catalogues": 2,
+        "profiles": 25,
+        "schedule": 5
+      },
+      "duration_ms": 43.613,
+      "record_count": 41,
+      "status": "success",
+      "vector_backend": "chromadb"
+    },
+    "plan_and_evaluation": {
+      "attempts": 1,
+      "duration_ms": 74.806,
+      "plan_hashes": {
+        "EMP-1001": "894ff28d9029e1332e36a62f2b1980f76b7ce06e6a14ba0447b3b094e7ea11f1",
+        "EMP-2001": "fa3ad420199b7f9ebebf285c35d5261b7b735eb40304cd6bde9398270ff13534",
+        "EMP-3001": "43a9e77a0fe757c611132d5a47b7258f033d36c942000edbbebc1fc1a3b0aef8",
+        "EMP-9002": "73563591852641b05fcbb8f39346c81917744697ea23d4ec36c4d0bc5d3f9f80",
+        "EMP-9004": "112e04fa24152ca4478de2a7711217a4eb99878233a9b249a0a918dc0cdaa569"
+      },
+      "record_count": 5,
+      "status": "success"
+    },
+    "quality_gate": {
+      "attempts": 1,
+      "duration_ms": 53.773,
+      "passed": 40,
+      "quarantined": 4,
+      "record_count": 46,
+      "status": "success",
+      "warned": 2
+    },
+    "schedule_event_listener": {
+      "attempts": 1,
+      "duration_ms": 0.2,
+      "record_count": 0,
+      "status": "success"
+    }
+  },
+  "started_at": "2026-12-06T05:24:08.869777+00:00"
+}

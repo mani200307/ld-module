@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-14",
+  "content_hash": "112e04fa24152ca4478de2a7711217a4eb99878233a9b249a0a918dc0cdaa569",
+  "deferred_modules": [],
+  "employee_id": "EMP-9004",
+  "features": {
+    "capacity_ratio": 6.0,
+    "high_load_weeks": 0.0,
+    "improvement_severity": 0.0,
+    "interview_strength": 0.0,
+    "jd_semantic_similarity": 0.0,
+    "jd_skill_coverage": 0.0,
+    "load_factor": 0.0,
+    "prerequisite_depth": 0.0,
+    "promotion_readiness_gap": 0.0,
+    "ramp_urgency": 0.0,
+    "stack_delta": 0.0,
+    "unsaid_responsibility_delta": 0.0,
+    "weekly_available_hours": 6.0
+  },
+  "gap_basis": [],
+  "gaps": [],
+  "journey": "onboarding",
+  "modules": [],
+  "plan_id": "PLAN-EMP-9004-v1",
+  "profile_evidence": {
+    "current_levels": null,
+    "current_skills": null,
+    "current_stack": null,
+    "observed_skills": null,
+    "skill_ratings": null,
+    "source_files": null,
+    "target_levels": null,
+    "target_stack": null
+  },
+  "status": "DRAFT",
+  "version": 1,
+  "versions": {
+    "dataset_hash": "5e5f95f4407d0b3cf86b22f2658e3a311efb1a65e76fc5ff1d582c26d743d120",
+    "feature_version": "features-v1",
+    "registry_version": "1.0.0",
+    "rules_version": "gate-v1",
+    "scoring_version": "rules-v3-matched-module-coverage"
+  }
+}

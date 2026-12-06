@@ -1,0 +1,22 @@
+{
+  "capacity_after": 6.0,
+  "capacity_before": 6.0,
+  "changes": [],
+  "content_hash": "8fb23a11a8b05160d3353c1d852d318e9e7802b973ed3451254c3d924eb0d174",
+  "diff_id": "DIFF-ROLLBACK-EMP-1001-v52",
+  "employee_id": "EMP-1001",
+  "event_id": "ROLLBACK-1",
+  "from_version": 51,
+  "latency_ms": 0,
+  "modules_deferred": [],
+  "plan_id": "PLAN-EMP-1001-v52",
+  "status": "DRAFT",
+  "to_version": 52,
+  "versions": {
+    "dataset_hash": "1152a79802b534e6c45440a3ef748081714148585ed97f3ebf2c051497ecd9c9",
+    "feature_version": "features-v1",
+    "registry_version": "1.0.0",
+    "rules_version": "gate-v1",
+    "scoring_version": "rules-v3-matched-module-coverage"
+  }
+}
