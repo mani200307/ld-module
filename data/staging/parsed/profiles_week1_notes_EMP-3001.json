@@ -1,0 +1,86 @@
+[
+  {
+    "confidence": 0.8,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "The release handoff happens in a shared channel,",
+    "item_type": "responsibility",
+    "relation": "covered",
+    "source_id": "EMP-3001",
+    "span": {
+      "end": 48,
+      "start": 0
+    },
+    "text": "The release handoff happens in a shared channel,"
+  },
+  {
+    "confidence": 0.8,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "the old batch job needs a manual restart,",
+    "item_type": "responsibility",
+    "relation": "conflicting",
+    "source_id": "EMP-3001",
+    "span": {
+      "end": 90,
+      "start": 49
+    },
+    "text": "the old batch job needs a manual restart,"
+  },
+  {
+    "confidence": 0.8,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "the support team prefers a short morning update,",
+    "item_type": "responsibility",
+    "relation": "new_unsaid",
+    "source_id": "EMP-3001",
+    "span": {
+      "end": 139,
+      "start": 91
+    },
+    "text": "the support team prefers a short morning update,"
+  },
+  {
+    "confidence": 0.8,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "and the finance export is checked by hand.",
+    "item_type": "responsibility",
+    "relation": "new_unsaid",
+    "source_id": "EMP-3001",
+    "span": {
+      "end": 182,
+      "start": 140
+    },
+    "text": "and the finance export is checked by hand."
+  },
+  {
+    "confidence": 0.8,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "The JD says deployments are fully automated,",
+    "item_type": "responsibility",
+    "relation": "new_unsaid",
+    "source_id": "EMP-3001",
+    "span": {
+      "end": 227,
+      "start": 183
+    },
+    "text": "The JD says deployments are fully automated,"
+  },
+  {
+    "confidence": 0.8,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "but this team still restarts the legacy job manually.",
+    "item_type": "responsibility",
+    "relation": "new_unsaid",
+    "source_id": "EMP-3001",
+    "span": {
+      "end": 281,
+      "start": 228
+    },
+    "text": "but this team still restarts the legacy job manually."
+  }
+]

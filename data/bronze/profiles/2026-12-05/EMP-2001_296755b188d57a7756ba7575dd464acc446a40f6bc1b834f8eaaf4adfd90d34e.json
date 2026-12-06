@@ -1,0 +1,31 @@
+{
+  "employee_id": "EMP-2001",
+  "observed_at": "2026-06-01",
+  "reviewers": [
+    {
+      "rating": 3,
+      "reviewer_id": "R1",
+      "theme": "mentoring"
+    },
+    {
+      "rating": 3,
+      "reviewer_id": "R2",
+      "theme": "mentoring"
+    },
+    {
+      "rating": 3,
+      "reviewer_id": "R3",
+      "theme": "mentoring"
+    },
+    {
+      "rating": 2,
+      "reviewer_id": "R4",
+      "theme": "mentoring"
+    },
+    {
+      "rating": 2,
+      "reviewer_id": "R5",
+      "theme": "mentoring"
+    }
+  ]
+}

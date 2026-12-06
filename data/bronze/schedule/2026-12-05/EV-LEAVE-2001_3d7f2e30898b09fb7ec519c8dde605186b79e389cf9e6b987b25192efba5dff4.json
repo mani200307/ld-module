@@ -1,0 +1,9 @@
+{
+  "capacity_hours": 1.5,
+  "employee_id": "EMP-2001",
+  "ends_at": "2027-01-31",
+  "event_id": "EV-LEAVE-2001",
+  "event_type": "LEAVE_APPROVED",
+  "idempotency_key": "leave-2001-v1",
+  "starts_at": "2027-01-04"
+}

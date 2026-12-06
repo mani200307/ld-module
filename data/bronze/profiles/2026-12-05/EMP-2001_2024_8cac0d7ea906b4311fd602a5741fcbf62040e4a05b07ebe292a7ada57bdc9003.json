@@ -1,0 +1,15 @@
+{
+  "competency_scores": {
+    "Communication": 3,
+    "Mentoring": 3,
+    "System Design": 3
+  },
+  "employee_id": "EMP-2001",
+  "improvements": [
+    "delegation"
+  ],
+  "observed_at": "2024-06-01",
+  "strengths": [
+    "delivery"
+  ]
+}

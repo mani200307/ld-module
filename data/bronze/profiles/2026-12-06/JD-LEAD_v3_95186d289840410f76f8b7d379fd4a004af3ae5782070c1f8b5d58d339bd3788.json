@@ -1,0 +1,29 @@
+{
+  "competency_matrix": {
+    "Communication": 4,
+    "Mentoring": 4,
+    "System Design": 4
+  },
+  "effective_date": "2026-01-01",
+  "responsibilities": [
+    "Guide architecture",
+    "Mentor engineers",
+    "Coordinate delivery"
+  ],
+  "role_id": "JD-LEAD",
+  "skills": [
+    {
+      "required_level": 4,
+      "skill": "System Design"
+    },
+    {
+      "required_level": 4,
+      "skill": "Mentoring"
+    },
+    {
+      "required_level": 4,
+      "skill": "Communication"
+    }
+  ],
+  "version": "v3"
+}

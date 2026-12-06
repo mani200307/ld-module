@@ -1,0 +1,9 @@
+{
+  "deadline": "2027-01-08",
+  "employee_id": "EMP-3001",
+  "ends_at": "2027-01-08",
+  "event_id": "EV-POC-3001",
+  "event_type": "POC_DEMO_MOVED",
+  "idempotency_key": "poc-3001-v1",
+  "starts_at": "2027-01-08"
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "confidence": 0.8,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "Source for EMP-2001: The team uses a morning handoff and checks the release dashboard.",
+    "item_type": "responsibility",
+    "relation": "covered",
+    "source_id": "EMP-2001",
+    "span": {
+      "end": 86,
+      "start": 0
+    },
+    "text": "Source for EMP-2001: The team uses a morning handoff and checks the release dashboard."
+  }
+]

@@ -1,0 +1,36 @@
+module_id,title,skills,level,hours,prerequisites,tracks,version
+M01,Backend Practice 01,Java,1,2,,onboarding;promotion;poc,v1
+M02,Cloud Practice 02,Spring,2,3,,onboarding;promotion;poc,v1
+M03,Data Practice 03,REST APIs,3,4,,onboarding;promotion;poc,v1
+M04,Streaming Practice 04,SQL,4,5,,onboarding;promotion;poc,v1
+M05,Testing Practice 05,Testing,5,6,,onboarding;promotion;poc,v1
+M06,Leadership Practice 06,Docker,1,2,,onboarding;promotion;poc,v1
+M07,Communication Practice 07,Kubernetes,2,3,,onboarding;promotion;poc,v1
+M08,Backend Practice 08,AWS,3,4,M01,onboarding;promotion;poc,v1
+M09,Cloud Practice 09,Azure,4,5,M02,onboarding;promotion;poc,v1
+M10,Data Practice 10,Python,5,6,M03,onboarding;promotion;poc,v1
+M11,Streaming Practice 11,Data Modeling,1,2,M04,onboarding;promotion;poc,v1
+M12,Testing Practice 12,Spark,2,3,M05,onboarding;promotion;poc,v1
+M13,Leadership Practice 13,Kafka,3,4,M06,onboarding;promotion;poc,v1
+M14,Communication Practice 14,Streaming,4,5,M07,onboarding;promotion;poc,v1
+M15,Backend Practice 15,System Design,5,6,M08,onboarding;promotion;poc,v1
+M16,Cloud Practice 16,Mentoring,1,2,M09,onboarding;promotion;poc,v1
+M17,Data Practice 17,Communication,2,3,M10,onboarding;promotion;poc,v1
+M18,Streaming Practice 18,Security,3,4,M11,onboarding;promotion;poc,v1
+M19,Testing Practice 19,CI/CD,4,5,M12,onboarding;promotion;poc,v1
+M20,Leadership Practice 20,Observability,5,6,M13,onboarding;promotion;poc,v1
+M21,Communication Practice 21,Java,1,2,M14,onboarding;promotion;poc,v1
+M22,Backend Practice 22,Spring,2,3,M15;M08,onboarding;promotion;poc,v1
+M23,Cloud Practice 23,REST APIs,3,4,M16;M09,onboarding;promotion;poc,v1
+M24,Data Practice 24,SQL,4,5,M17;M10,onboarding;promotion;poc,v1
+M25,Streaming Practice 25,Testing,5,6,M18;M11,onboarding;promotion;poc,v1
+M26,Testing Practice 26,Docker,1,2,M19;M12,onboarding;promotion;poc,v1
+M27,Leadership Practice 27,Kubernetes,2,3,M20;M13,onboarding;promotion;poc,v1
+M28,Communication Practice 28,AWS,3,4,M21;M14,onboarding;promotion;poc,v1
+M29,Backend Practice 29,Azure,4,5,M22;M15,onboarding;promotion;poc,v1
+M30,Cloud Practice 30,Python,5,6,M23;M16,onboarding;promotion;poc,v1
+M31,Data Practice 31,Data Modeling,1,2,M24;M17,onboarding;promotion;poc,v1
+M32,Streaming Practice 32,Spark,2,3,M25;M18,onboarding;promotion;poc,v1
+M33,Testing Practice 33,Kafka,3,4,M26;M19,onboarding;promotion;poc,v1
+M34,Leadership Practice 34,Streaming,4,5,M27;M20,onboarding;promotion;poc,v1
+M35,Communication Practice 35,System Design,5,6,M28;M21,onboarding;promotion;poc,v1

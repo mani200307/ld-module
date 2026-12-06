@@ -1,0 +1,11 @@
+{
+  "employee_id": "EMP-9004",
+  "jd_version": "v1",
+  "join_date": "2026-01-01",
+  "journey": "onboarding",
+  "missing_schedule": true,
+  "ratings": {
+    "Java": 3
+  },
+  "verdict": "Proceed"
+}

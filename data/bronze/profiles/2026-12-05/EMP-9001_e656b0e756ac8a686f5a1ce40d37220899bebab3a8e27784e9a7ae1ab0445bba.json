@@ -1,0 +1,9 @@
+{
+  "employee_id": "EMP-9001",
+  "join_date": "2026-01-01",
+  "journey": "onboarding",
+  "ratings": {
+    "Java": 3
+  },
+  "verdict": "Proceed"
+}

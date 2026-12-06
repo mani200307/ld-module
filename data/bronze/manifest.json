@@ -1,0 +1,722 @@
+[
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-2001_2024_8cac0d7ea906b4311fd602a5741fcbf62040e4a05b07ebe292a7ada57bdc9003.json",
+    "ingested_at": "2026-12-05T12:08:22.834059+00:00",
+    "sha256": "8cac0d7ea906b4311fd602a5741fcbf62040e4a05b07ebe292a7ada57bdc9003",
+    "size_bytes": 239,
+    "source_id": "EMP-2001_2024",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/appraisals/EMP-2001_2024.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-2001_2025_db9979cb73f88c98104289b294e867b4788f187378e54b637efbc77fa7ef4bef.json",
+    "ingested_at": "2026-12-05T12:08:22.842586+00:00",
+    "sha256": "db9979cb73f88c98104289b294e867b4788f187378e54b637efbc77fa7ef4bef",
+    "size_bytes": 239,
+    "source_id": "EMP-2001_2025",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/appraisals/EMP-2001_2025.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-2001_2026_7804cda3da504dc7bf91ed2b9d7155bb3c458efc0b0b744a789038ad28361613.json",
+    "ingested_at": "2026-12-05T12:08:22.846555+00:00",
+    "sha256": "7804cda3da504dc7bf91ed2b9d7155bb3c458efc0b0b744a789038ad28361613",
+    "size_bytes": 239,
+    "source_id": "EMP-2001_2026",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/appraisals/EMP-2001_2026.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/employees_975e3f4c2f67a9d38fa5d5bd071e5ad3e97bd984547bd4658622763d61244bdd.csv",
+    "ingested_at": "2026-12-05T12:08:22.850562+00:00",
+    "sha256": "975e3f4c2f67a9d38fa5d5bd071e5ad3e97bd984547bd4658622763d61244bdd",
+    "size_bytes": 2950,
+    "source_id": "employees",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/employees.csv"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-2001_296755b188d57a7756ba7575dd464acc446a40f6bc1b834f8eaaf4adfd90d34e.json",
+    "ingested_at": "2026-12-05T12:08:22.853261+00:00",
+    "sha256": "296755b188d57a7756ba7575dd464acc446a40f6bc1b834f8eaaf4adfd90d34e",
+    "size_bytes": 514,
+    "source_id": "EMP-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/feedback_360/EMP-2001.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-1001_292faa2088ef597480ac49ce7d2921ee2a27a767fee2ad731c5588aeddc10ad9.json",
+    "ingested_at": "2026-12-05T12:08:22.855190+00:00",
+    "sha256": "292faa2088ef597480ac49ce7d2921ee2a27a767fee2ad731c5588aeddc10ad9",
+    "size_bytes": 301,
+    "source_id": "EMP-1001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/interview_feedback/EMP-1001.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-2001_a12524c9435d8764dbb59f1e69724cda140ff1266d9833c4ae8c417891d67dc8.json",
+    "ingested_at": "2026-12-05T12:08:22.857452+00:00",
+    "sha256": "a12524c9435d8764dbb59f1e69724cda140ff1266d9833c4ae8c417891d67dc8",
+    "size_bytes": 301,
+    "source_id": "EMP-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/interview_feedback/EMP-2001.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-3001_fb66583efb47572496d60a9c44bbf097303b67e4ea58a682fc38ad0c9016a99b.json",
+    "ingested_at": "2026-12-05T12:08:22.859586+00:00",
+    "sha256": "fb66583efb47572496d60a9c44bbf097303b67e4ea58a682fc38ad0c9016a99b",
+    "size_bytes": 301,
+    "source_id": "EMP-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/interview_feedback/EMP-3001.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/JD-BACKEND_v1_546c7d7198c6582a1d70597ad29011f136ddfd9e03ef2cb46232297d3e5d2eb5.json",
+    "ingested_at": "2026-12-05T12:08:22.862259+00:00",
+    "sha256": "546c7d7198c6582a1d70597ad29011f136ddfd9e03ef2cb46232297d3e5d2eb5",
+    "size_bytes": 504,
+    "source_id": "JD-BACKEND_v1",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/jds/JD-BACKEND_v1.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/JD-BACKEND_v2_5ace551fc3c653811166799b8c76b1c3812d05869f824f760fa16ba1e43894a8.json",
+    "ingested_at": "2026-12-05T12:08:22.864339+00:00",
+    "sha256": "5ace551fc3c653811166799b8c76b1c3812d05869f824f760fa16ba1e43894a8",
+    "size_bytes": 504,
+    "source_id": "JD-BACKEND_v2",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/jds/JD-BACKEND_v2.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/JD-BACKEND_v3_af6016e2c6b75c3838c90e1d52ebbb3ee39b92abc9b193975c2dc58c2a958f43.json",
+    "ingested_at": "2026-12-05T12:08:22.866560+00:00",
+    "sha256": "af6016e2c6b75c3838c90e1d52ebbb3ee39b92abc9b193975c2dc58c2a958f43",
+    "size_bytes": 504,
+    "source_id": "JD-BACKEND_v3",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/jds/JD-BACKEND_v3.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/JD-LEAD_v3_95186d289840410f76f8b7d379fd4a004af3ae5782070c1f8b5d58d339bd3788.json",
+    "ingested_at": "2026-12-05T12:08:22.868492+00:00",
+    "sha256": "95186d289840410f76f8b7d379fd4a004af3ae5782070c1f8b5d58d339bd3788",
+    "size_bytes": 509,
+    "source_id": "JD-LEAD_v3",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/jds/JD-LEAD_v3.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-9001_e656b0e756ac8a686f5a1ce40d37220899bebab3a8e27784e9a7ae1ab0445bba.json",
+    "ingested_at": "2026-12-05T12:08:22.870083+00:00",
+    "sha256": "e656b0e756ac8a686f5a1ce40d37220899bebab3a8e27784e9a7ae1ab0445bba",
+    "size_bytes": 146,
+    "source_id": "EMP-9001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9001.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-9002_3f73e3124cbd14766cffb9eed58ebb297a351a86834962a74b838a281f90126d.json",
+    "ingested_at": "2026-12-05T12:08:22.871694+00:00",
+    "sha256": "3f73e3124cbd14766cffb9eed58ebb297a351a86834962a74b838a281f90126d",
+    "size_bytes": 262,
+    "source_id": "EMP-9002",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9002.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-9003_8fe61225ef40b1ec24b568a93f33080810f0635c3f42bdfe92d43bdd6671bf91.json",
+    "ingested_at": "2026-12-05T12:08:22.873744+00:00",
+    "sha256": "8fe61225ef40b1ec24b568a93f33080810f0635c3f42bdfe92d43bdd6671bf91",
+    "size_bytes": 167,
+    "source_id": "EMP-9003",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9003.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-9004_b35e57928eb6d1021ed6b8a49b6b81df13e5879a1627abbdf568226d08917b01.json",
+    "ingested_at": "2026-12-05T12:08:22.875418+00:00",
+    "sha256": "b35e57928eb6d1021ed6b8a49b6b81df13e5879a1627abbdf568226d08917b01",
+    "size_bytes": 196,
+    "source_id": "EMP-9004",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9004.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-9005_3ac4aba80642df57f3e0e6c6996db02a8c64a139246f8e5ed5d5bfbb07f038c2.json",
+    "ingested_at": "2026-12-05T12:08:22.877090+00:00",
+    "sha256": "3ac4aba80642df57f3e0e6c6996db02a8c64a139246f8e5ed5d5bfbb07f038c2",
+    "size_bytes": 121,
+    "source_id": "EMP-9005",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9005.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-9999_1e78900ce426b039bf7b16a7a1955ec564220154fb82ae98da64f4a57e295689.json",
+    "ingested_at": "2026-12-05T12:08:22.878713+00:00",
+    "sha256": "1e78900ce426b039bf7b16a7a1955ec564220154fb82ae98da64f4a57e295689",
+    "size_bytes": 137,
+    "source_id": "EMP-9999",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9999.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/POC-3001_ad7b33800e7e3e68d781d8e01a7ad4c0c83bd670731e6abeb266bb2289f43e6b.md",
+    "ingested_at": "2026-12-05T12:08:22.880248+00:00",
+    "sha256": "ad7b33800e7e3e68d781d8e01a7ad4c0c83bd670731e6abeb266bb2289f43e6b",
+    "size_bytes": 228,
+    "source_id": "POC-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/poc_briefs/POC-3001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-1001_9099b30060dd07d655964589d49d88d211911f0d94b1cacf910bb015917b58e6.txt",
+    "ingested_at": "2026-12-05T12:08:22.882803+00:00",
+    "sha256": "9099b30060dd07d655964589d49d88d211911f0d94b1cacf910bb015917b58e6",
+    "size_bytes": 125,
+    "source_id": "EMP-1001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/resumes/EMP-1001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-2001_ae41c6812824c13069d73245e769093ebe1a8df332e04a4925452f4faeeebef1.txt",
+    "ingested_at": "2026-12-05T12:08:22.885469+00:00",
+    "sha256": "ae41c6812824c13069d73245e769093ebe1a8df332e04a4925452f4faeeebef1",
+    "size_bytes": 125,
+    "source_id": "EMP-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/resumes/EMP-2001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-3001_9e086f0ce922632140aaeac75f7020f7e952d39f8ee44e61c3230718c6218cb7.txt",
+    "ingested_at": "2026-12-05T12:08:22.888960+00:00",
+    "sha256": "9e086f0ce922632140aaeac75f7020f7e952d39f8ee44e61c3230718c6218cb7",
+    "size_bytes": 105,
+    "source_id": "EMP-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/resumes/EMP-3001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-1001_6755790081a0442d3ca56ad84ed6cc240285a9feddc5bcef0ceb8f294a593adc.txt",
+    "ingested_at": "2026-12-05T12:08:22.892331+00:00",
+    "sha256": "6755790081a0442d3ca56ad84ed6cc240285a9feddc5bcef0ceb8f294a593adc",
+    "size_bytes": 282,
+    "source_id": "EMP-1001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/week1_notes/EMP-1001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-2001_6755790081a0442d3ca56ad84ed6cc240285a9feddc5bcef0ceb8f294a593adc.txt",
+    "ingested_at": "2026-12-05T12:08:22.894689+00:00",
+    "sha256": "6755790081a0442d3ca56ad84ed6cc240285a9feddc5bcef0ceb8f294a593adc",
+    "size_bytes": 282,
+    "source_id": "EMP-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/week1_notes/EMP-2001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/EMP-3001_6755790081a0442d3ca56ad84ed6cc240285a9feddc5bcef0ceb8f294a593adc.txt",
+    "ingested_at": "2026-12-05T12:08:22.896748+00:00",
+    "sha256": "6755790081a0442d3ca56ad84ed6cc240285a9feddc5bcef0ceb8f294a593adc",
+    "size_bytes": 282,
+    "source_id": "EMP-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/week1_notes/EMP-3001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/catalogues/2026-12-05/modules_31ad712c40fc9a00442bf56bb4dd1ac1fe03d9b02771c9328b5fd11a3982b371.csv",
+    "ingested_at": "2026-12-05T12:08:22.900464+00:00",
+    "sha256": "31ad712c40fc9a00442bf56bb4dd1ac1fe03d9b02771c9328b5fd11a3982b371",
+    "size_bytes": 2556,
+    "source_id": "modules",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/catalogues/modules.csv"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/catalogues/2026-12-05/rubric_templates_f9183055a3019f88aa100350ab52961c40af8554a5a95dd54b94e7731bb0634f.json",
+    "ingested_at": "2026-12-05T12:08:22.906120+00:00",
+    "sha256": "f9183055a3019f88aa100350ab52961c40af8554a5a95dd54b94e7731bb0634f",
+    "size_bytes": 2556,
+    "source_id": "rubric_templates",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/catalogues/rubric_templates.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/schedule/2026-12-05/calendar_events_0a16b87f5d9089b179e1fbbcbebf42bc921c7d853c92b7272e1da95c8e6238fa.csv",
+    "ingested_at": "2026-12-05T12:08:22.909282+00:00",
+    "sha256": "0a16b87f5d9089b179e1fbbcbebf42bc921c7d853c92b7272e1da95c8e6238fa",
+    "size_bytes": 1401,
+    "source_id": "calendar_events",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/schedule/calendar_events.csv"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/schedule/2026-12-05/EV-LEAVE-2001_3d7f2e30898b09fb7ec519c8dde605186b79e389cf9e6b987b25192efba5dff4.json",
+    "ingested_at": "2026-12-05T12:08:22.910920+00:00",
+    "sha256": "3d7f2e30898b09fb7ec519c8dde605186b79e389cf9e6b987b25192efba5dff4",
+    "size_bytes": 216,
+    "source_id": "EV-LEAVE-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/schedule/events/EV-LEAVE-2001.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/schedule/2026-12-05/EV-POC-3001_efb00d3bfb3cb9781f1fa682b530946f93c93220169f6dd0019787f8d71616a1.json",
+    "ingested_at": "2026-12-05T12:08:22.912588+00:00",
+    "sha256": "efb00d3bfb3cb9781f1fa682b530946f93c93220169f6dd0019787f8d71616a1",
+    "size_bytes": 215,
+    "source_id": "EV-POC-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/schedule/events/EV-POC-3001.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/schedule/2026-12-05/EV-RELEASE-1001_589f4b1e2ebc9e480f2f7cd6f7958b1bd872be2ede8370ee7349e87149176f33.json",
+    "ingested_at": "2026-12-05T12:08:22.914067+00:00",
+    "sha256": "589f4b1e2ebc9e480f2f7cd6f7958b1bd872be2ede8370ee7349e87149176f33",
+    "size_bytes": 218,
+    "source_id": "EV-RELEASE-1001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/schedule/events/EV-RELEASE-1001.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/schedule/2026-12-05/leave_shift_feed_262e49b36fd682e79bf10f6994b91e8ecad52d5b068f54659e7d19f383721434.csv",
+    "ingested_at": "2026-12-05T12:08:22.915582+00:00",
+    "sha256": "262e49b36fd682e79bf10f6994b91e8ecad52d5b068f54659e7d19f383721434",
+    "size_bytes": 955,
+    "source_id": "leave_shift_feed",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/schedule/leave_shift_feed.csv"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-05/EMP-1001_bf50f75f82e5c1caa75dec5562b6e75fde7f5e923c2c7286cb8b19f05d1fd79e.md",
+    "ingested_at": "2026-12-05T12:08:22.918236+00:00",
+    "sha256": "bf50f75f82e5c1caa75dec5562b6e75fde7f5e923c2c7286cb8b19f05d1fd79e",
+    "size_bytes": 85,
+    "source_id": "EMP-1001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/kt_docs/EMP-1001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-05/EMP-2001_52fe445d5f304859d0755b22b7a1e9387165a4089e95d5e1fd0830e1a6863f09.md",
+    "ingested_at": "2026-12-05T12:08:22.920208+00:00",
+    "sha256": "52fe445d5f304859d0755b22b7a1e9387165a4089e95d5e1fd0830e1a6863f09",
+    "size_bytes": 85,
+    "source_id": "EMP-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/kt_docs/EMP-2001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-05/EMP-3001_2d52cef2931b3d62c0c46e4a2b4db7d329183b0a76513ea8e5db640569333799.md",
+    "ingested_at": "2026-12-05T12:08:22.922553+00:00",
+    "sha256": "2d52cef2931b3d62c0c46e4a2b4db7d329183b0a76513ea8e5db640569333799",
+    "size_bytes": 85,
+    "source_id": "EMP-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/kt_docs/EMP-3001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-05/EMP-1001_62569960f899496084c6eef600785f6a2e3190a59b1f1e888cf8db3d15b4ddad.md",
+    "ingested_at": "2026-12-05T12:08:22.924469+00:00",
+    "sha256": "62569960f899496084c6eef600785f6a2e3190a59b1f1e888cf8db3d15b4ddad",
+    "size_bytes": 84,
+    "source_id": "EMP-1001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/meeting_notes/EMP-1001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-05/EMP-2001_340f7738db41e4538df5572fff0104003a3cd0f6654567540abd3dbefdd28982.md",
+    "ingested_at": "2026-12-05T12:08:22.928166+00:00",
+    "sha256": "340f7738db41e4538df5572fff0104003a3cd0f6654567540abd3dbefdd28982",
+    "size_bytes": 84,
+    "source_id": "EMP-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/meeting_notes/EMP-2001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-05/EMP-3001_8edaabb8993644f9cf4eb7c279f62c4175f127a3213dc77c64d9bb8d72720df1.md",
+    "ingested_at": "2026-12-05T12:08:22.929935+00:00",
+    "sha256": "8edaabb8993644f9cf4eb7c279f62c4175f127a3213dc77c64d9bb8d72720df1",
+    "size_bytes": 84,
+    "source_id": "EMP-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/meeting_notes/EMP-3001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-05/EMP-1001_6a6c1dd7c467d402e245531a86dcfeaaeb6b20209f2ffd993f3d4d8eae04e556.txt",
+    "ingested_at": "2026-12-05T12:08:22.932187+00:00",
+    "sha256": "6a6c1dd7c467d402e245531a86dcfeaaeb6b20209f2ffd993f3d4d8eae04e556",
+    "size_bytes": 87,
+    "source_id": "EMP-1001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/transcripts/EMP-1001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-05/EMP-2001_440f3798f2b7f85e150eb93addbb870808346f47503253a10fee82c26c26d3e2.txt",
+    "ingested_at": "2026-12-05T12:08:22.934652+00:00",
+    "sha256": "440f3798f2b7f85e150eb93addbb870808346f47503253a10fee82c26c26d3e2",
+    "size_bytes": 87,
+    "source_id": "EMP-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/transcripts/EMP-2001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-05/EMP-3001_8dea5d68b52edbfe40c71aa7dd778842624d82a32f4062b2cbdedf4e2dcfb1c9.txt",
+    "ingested_at": "2026-12-05T12:08:22.937043+00:00",
+    "sha256": "8dea5d68b52edbfe40c71aa7dd778842624d82a32f4062b2cbdedf4e2dcfb1c9",
+    "size_bytes": 87,
+    "source_id": "EMP-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/transcripts/EMP-3001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/catalogues/2026-12-05/modules_99a6cfcd158c4f04ae1aaee987bc462b7921a5055fc43ed1e7147991cc74f16c.csv",
+    "ingested_at": "2026-12-05T12:18:11.971904+00:00",
+    "sha256": "99a6cfcd158c4f04ae1aaee987bc462b7921a5055fc43ed1e7147991cc74f16c",
+    "size_bytes": 2556,
+    "source_id": "modules",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/catalogues/modules.csv"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/POC-3001_c70b1ef3e84fa714a8e18bd6743e2730814e99ab579b075cc2d408c358499749.md",
+    "ingested_at": "2026-12-05T13:09:41.373972+00:00",
+    "sha256": "c70b1ef3e84fa714a8e18bd6743e2730814e99ab579b075cc2d408c358499749",
+    "size_bytes": 228,
+    "source_id": "POC-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/poc_briefs/POC-3001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/schedule/2026-12-05/leave_shift_feed_b3056ba48ac72e2208020feaff6fce708c2eadd845c71377c157555df503bca0.csv",
+    "ingested_at": "2026-12-05T13:09:41.392550+00:00",
+    "sha256": "b3056ba48ac72e2208020feaff6fce708c2eadd845c71377c157555df503bca0",
+    "size_bytes": 1095,
+    "source_id": "leave_shift_feed",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/schedule/leave_shift_feed.csv"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/JD-BACKEND_v4_bfa2630f5bb10b5a45a002f50b4ad5dd0c8fb0957021d4daf920185f2fae0005.json",
+    "ingested_at": "2026-12-05T13:11:30.009057+00:00",
+    "sha256": "bfa2630f5bb10b5a45a002f50b4ad5dd0c8fb0957021d4daf920185f2fae0005",
+    "size_bytes": 451,
+    "source_id": "JD-BACKEND_v4",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/jds/JD-BACKEND_v4.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/POC-3001_33204875ce7ca1d23209fc9c8e2ae7b498917341d5dde4c1d4ba207d126b50a2.md",
+    "ingested_at": "2026-12-05T13:11:30.018134+00:00",
+    "sha256": "33204875ce7ca1d23209fc9c8e2ae7b498917341d5dde4c1d4ba207d126b50a2",
+    "size_bytes": 334,
+    "source_id": "POC-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/poc_briefs/POC-3001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-05/POC-3001_1ed2c8ef4bc857da33fe310f44835f0e5d2cf17c19727e526fa3891f5cfaa459.md",
+    "ingested_at": "2026-12-05T13:12:50.370099+00:00",
+    "sha256": "1ed2c8ef4bc857da33fe310f44835f0e5d2cf17c19727e526fa3891f5cfaa459",
+    "size_bytes": 281,
+    "source_id": "POC-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/poc_briefs/POC-3001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-2001_2024_8cac0d7ea906b4311fd602a5741fcbf62040e4a05b07ebe292a7ada57bdc9003.json",
+    "ingested_at": "2026-12-06T04:40:15.474908+00:00",
+    "sha256": "8cac0d7ea906b4311fd602a5741fcbf62040e4a05b07ebe292a7ada57bdc9003",
+    "size_bytes": 239,
+    "source_id": "EMP-2001_2024",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/appraisals/EMP-2001_2024.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-2001_2025_db9979cb73f88c98104289b294e867b4788f187378e54b637efbc77fa7ef4bef.json",
+    "ingested_at": "2026-12-06T04:40:15.478287+00:00",
+    "sha256": "db9979cb73f88c98104289b294e867b4788f187378e54b637efbc77fa7ef4bef",
+    "size_bytes": 239,
+    "source_id": "EMP-2001_2025",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/appraisals/EMP-2001_2025.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-2001_2026_7804cda3da504dc7bf91ed2b9d7155bb3c458efc0b0b744a789038ad28361613.json",
+    "ingested_at": "2026-12-06T04:40:15.480370+00:00",
+    "sha256": "7804cda3da504dc7bf91ed2b9d7155bb3c458efc0b0b744a789038ad28361613",
+    "size_bytes": 239,
+    "source_id": "EMP-2001_2026",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/appraisals/EMP-2001_2026.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/employees_975e3f4c2f67a9d38fa5d5bd071e5ad3e97bd984547bd4658622763d61244bdd.csv",
+    "ingested_at": "2026-12-06T04:40:15.482724+00:00",
+    "sha256": "975e3f4c2f67a9d38fa5d5bd071e5ad3e97bd984547bd4658622763d61244bdd",
+    "size_bytes": 2950,
+    "source_id": "employees",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/employees.csv"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-2001_296755b188d57a7756ba7575dd464acc446a40f6bc1b834f8eaaf4adfd90d34e.json",
+    "ingested_at": "2026-12-06T04:40:15.483948+00:00",
+    "sha256": "296755b188d57a7756ba7575dd464acc446a40f6bc1b834f8eaaf4adfd90d34e",
+    "size_bytes": 514,
+    "source_id": "EMP-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/feedback_360/EMP-2001.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-1001_292faa2088ef597480ac49ce7d2921ee2a27a767fee2ad731c5588aeddc10ad9.json",
+    "ingested_at": "2026-12-06T04:40:15.485216+00:00",
+    "sha256": "292faa2088ef597480ac49ce7d2921ee2a27a767fee2ad731c5588aeddc10ad9",
+    "size_bytes": 301,
+    "source_id": "EMP-1001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/interview_feedback/EMP-1001.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-2001_a12524c9435d8764dbb59f1e69724cda140ff1266d9833c4ae8c417891d67dc8.json",
+    "ingested_at": "2026-12-06T04:40:15.486223+00:00",
+    "sha256": "a12524c9435d8764dbb59f1e69724cda140ff1266d9833c4ae8c417891d67dc8",
+    "size_bytes": 301,
+    "source_id": "EMP-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/interview_feedback/EMP-2001.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-3001_fb66583efb47572496d60a9c44bbf097303b67e4ea58a682fc38ad0c9016a99b.json",
+    "ingested_at": "2026-12-06T04:40:15.490673+00:00",
+    "sha256": "fb66583efb47572496d60a9c44bbf097303b67e4ea58a682fc38ad0c9016a99b",
+    "size_bytes": 301,
+    "source_id": "EMP-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/interview_feedback/EMP-3001.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/JD-BACKEND_v1_546c7d7198c6582a1d70597ad29011f136ddfd9e03ef2cb46232297d3e5d2eb5.json",
+    "ingested_at": "2026-12-06T04:40:15.492351+00:00",
+    "sha256": "546c7d7198c6582a1d70597ad29011f136ddfd9e03ef2cb46232297d3e5d2eb5",
+    "size_bytes": 504,
+    "source_id": "JD-BACKEND_v1",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/jds/JD-BACKEND_v1.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/JD-BACKEND_v2_5ace551fc3c653811166799b8c76b1c3812d05869f824f760fa16ba1e43894a8.json",
+    "ingested_at": "2026-12-06T04:40:15.493303+00:00",
+    "sha256": "5ace551fc3c653811166799b8c76b1c3812d05869f824f760fa16ba1e43894a8",
+    "size_bytes": 504,
+    "source_id": "JD-BACKEND_v2",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/jds/JD-BACKEND_v2.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/JD-BACKEND_v3_af6016e2c6b75c3838c90e1d52ebbb3ee39b92abc9b193975c2dc58c2a958f43.json",
+    "ingested_at": "2026-12-06T04:40:15.494734+00:00",
+    "sha256": "af6016e2c6b75c3838c90e1d52ebbb3ee39b92abc9b193975c2dc58c2a958f43",
+    "size_bytes": 504,
+    "source_id": "JD-BACKEND_v3",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/jds/JD-BACKEND_v3.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/JD-BACKEND_v4_bfa2630f5bb10b5a45a002f50b4ad5dd0c8fb0957021d4daf920185f2fae0005.json",
+    "ingested_at": "2026-12-06T04:40:15.496717+00:00",
+    "sha256": "bfa2630f5bb10b5a45a002f50b4ad5dd0c8fb0957021d4daf920185f2fae0005",
+    "size_bytes": 451,
+    "source_id": "JD-BACKEND_v4",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/jds/JD-BACKEND_v4.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/JD-LEAD_v3_95186d289840410f76f8b7d379fd4a004af3ae5782070c1f8b5d58d339bd3788.json",
+    "ingested_at": "2026-12-06T04:40:15.499459+00:00",
+    "sha256": "95186d289840410f76f8b7d379fd4a004af3ae5782070c1f8b5d58d339bd3788",
+    "size_bytes": 509,
+    "source_id": "JD-LEAD_v3",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/jds/JD-LEAD_v3.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-9001_e656b0e756ac8a686f5a1ce40d37220899bebab3a8e27784e9a7ae1ab0445bba.json",
+    "ingested_at": "2026-12-06T04:40:15.500941+00:00",
+    "sha256": "e656b0e756ac8a686f5a1ce40d37220899bebab3a8e27784e9a7ae1ab0445bba",
+    "size_bytes": 146,
+    "source_id": "EMP-9001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9001.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-9002_3f73e3124cbd14766cffb9eed58ebb297a351a86834962a74b838a281f90126d.json",
+    "ingested_at": "2026-12-06T04:40:15.502245+00:00",
+    "sha256": "3f73e3124cbd14766cffb9eed58ebb297a351a86834962a74b838a281f90126d",
+    "size_bytes": 262,
+    "source_id": "EMP-9002",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9002.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-9003_8fe61225ef40b1ec24b568a93f33080810f0635c3f42bdfe92d43bdd6671bf91.json",
+    "ingested_at": "2026-12-06T04:40:15.503223+00:00",
+    "sha256": "8fe61225ef40b1ec24b568a93f33080810f0635c3f42bdfe92d43bdd6671bf91",
+    "size_bytes": 167,
+    "source_id": "EMP-9003",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9003.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-9004_b35e57928eb6d1021ed6b8a49b6b81df13e5879a1627abbdf568226d08917b01.json",
+    "ingested_at": "2026-12-06T04:40:15.504311+00:00",
+    "sha256": "b35e57928eb6d1021ed6b8a49b6b81df13e5879a1627abbdf568226d08917b01",
+    "size_bytes": 196,
+    "source_id": "EMP-9004",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9004.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-9005_3ac4aba80642df57f3e0e6c6996db02a8c64a139246f8e5ed5d5bfbb07f038c2.json",
+    "ingested_at": "2026-12-06T04:40:15.505595+00:00",
+    "sha256": "3ac4aba80642df57f3e0e6c6996db02a8c64a139246f8e5ed5d5bfbb07f038c2",
+    "size_bytes": 121,
+    "source_id": "EMP-9005",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9005.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-9999_1e78900ce426b039bf7b16a7a1955ec564220154fb82ae98da64f4a57e295689.json",
+    "ingested_at": "2026-12-06T04:40:15.506638+00:00",
+    "sha256": "1e78900ce426b039bf7b16a7a1955ec564220154fb82ae98da64f4a57e295689",
+    "size_bytes": 137,
+    "source_id": "EMP-9999",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/malformed/EMP-9999.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/POC-3001_1ed2c8ef4bc857da33fe310f44835f0e5d2cf17c19727e526fa3891f5cfaa459.md",
+    "ingested_at": "2026-12-06T04:40:15.507689+00:00",
+    "sha256": "1ed2c8ef4bc857da33fe310f44835f0e5d2cf17c19727e526fa3891f5cfaa459",
+    "size_bytes": 281,
+    "source_id": "POC-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/poc_briefs/POC-3001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-1001_9099b30060dd07d655964589d49d88d211911f0d94b1cacf910bb015917b58e6.txt",
+    "ingested_at": "2026-12-06T04:40:15.509512+00:00",
+    "sha256": "9099b30060dd07d655964589d49d88d211911f0d94b1cacf910bb015917b58e6",
+    "size_bytes": 125,
+    "source_id": "EMP-1001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/resumes/EMP-1001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-2001_ae41c6812824c13069d73245e769093ebe1a8df332e04a4925452f4faeeebef1.txt",
+    "ingested_at": "2026-12-06T04:40:15.510711+00:00",
+    "sha256": "ae41c6812824c13069d73245e769093ebe1a8df332e04a4925452f4faeeebef1",
+    "size_bytes": 125,
+    "source_id": "EMP-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/resumes/EMP-2001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-3001_9e086f0ce922632140aaeac75f7020f7e952d39f8ee44e61c3230718c6218cb7.txt",
+    "ingested_at": "2026-12-06T04:40:15.511915+00:00",
+    "sha256": "9e086f0ce922632140aaeac75f7020f7e952d39f8ee44e61c3230718c6218cb7",
+    "size_bytes": 105,
+    "source_id": "EMP-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/resumes/EMP-3001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-1001_6755790081a0442d3ca56ad84ed6cc240285a9feddc5bcef0ceb8f294a593adc.txt",
+    "ingested_at": "2026-12-06T04:40:15.513002+00:00",
+    "sha256": "6755790081a0442d3ca56ad84ed6cc240285a9feddc5bcef0ceb8f294a593adc",
+    "size_bytes": 282,
+    "source_id": "EMP-1001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/week1_notes/EMP-1001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-2001_6755790081a0442d3ca56ad84ed6cc240285a9feddc5bcef0ceb8f294a593adc.txt",
+    "ingested_at": "2026-12-06T04:40:15.514463+00:00",
+    "sha256": "6755790081a0442d3ca56ad84ed6cc240285a9feddc5bcef0ceb8f294a593adc",
+    "size_bytes": 282,
+    "source_id": "EMP-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/week1_notes/EMP-2001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/EMP-3001_6755790081a0442d3ca56ad84ed6cc240285a9feddc5bcef0ceb8f294a593adc.txt",
+    "ingested_at": "2026-12-06T04:40:15.516131+00:00",
+    "sha256": "6755790081a0442d3ca56ad84ed6cc240285a9feddc5bcef0ceb8f294a593adc",
+    "size_bytes": 282,
+    "source_id": "EMP-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/week1_notes/EMP-3001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/catalogues/2026-12-06/modules_99a6cfcd158c4f04ae1aaee987bc462b7921a5055fc43ed1e7147991cc74f16c.csv",
+    "ingested_at": "2026-12-06T04:40:15.518232+00:00",
+    "sha256": "99a6cfcd158c4f04ae1aaee987bc462b7921a5055fc43ed1e7147991cc74f16c",
+    "size_bytes": 2556,
+    "source_id": "modules",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/catalogues/modules.csv"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/catalogues/2026-12-06/rubric_templates_f9183055a3019f88aa100350ab52961c40af8554a5a95dd54b94e7731bb0634f.json",
+    "ingested_at": "2026-12-06T04:40:15.519267+00:00",
+    "sha256": "f9183055a3019f88aa100350ab52961c40af8554a5a95dd54b94e7731bb0634f",
+    "size_bytes": 2556,
+    "source_id": "rubric_templates",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/catalogues/rubric_templates.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/schedule/2026-12-06/calendar_events_0a16b87f5d9089b179e1fbbcbebf42bc921c7d853c92b7272e1da95c8e6238fa.csv",
+    "ingested_at": "2026-12-06T04:40:15.521348+00:00",
+    "sha256": "0a16b87f5d9089b179e1fbbcbebf42bc921c7d853c92b7272e1da95c8e6238fa",
+    "size_bytes": 1401,
+    "source_id": "calendar_events",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/schedule/calendar_events.csv"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/schedule/2026-12-06/EV-LEAVE-2001_3d7f2e30898b09fb7ec519c8dde605186b79e389cf9e6b987b25192efba5dff4.json",
+    "ingested_at": "2026-12-06T04:40:15.522955+00:00",
+    "sha256": "3d7f2e30898b09fb7ec519c8dde605186b79e389cf9e6b987b25192efba5dff4",
+    "size_bytes": 216,
+    "source_id": "EV-LEAVE-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/schedule/events/EV-LEAVE-2001.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/schedule/2026-12-06/EV-POC-3001_efb00d3bfb3cb9781f1fa682b530946f93c93220169f6dd0019787f8d71616a1.json",
+    "ingested_at": "2026-12-06T04:40:15.524661+00:00",
+    "sha256": "efb00d3bfb3cb9781f1fa682b530946f93c93220169f6dd0019787f8d71616a1",
+    "size_bytes": 215,
+    "source_id": "EV-POC-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/schedule/events/EV-POC-3001.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/schedule/2026-12-06/EV-RELEASE-1001_589f4b1e2ebc9e480f2f7cd6f7958b1bd872be2ede8370ee7349e87149176f33.json",
+    "ingested_at": "2026-12-06T04:40:15.526037+00:00",
+    "sha256": "589f4b1e2ebc9e480f2f7cd6f7958b1bd872be2ede8370ee7349e87149176f33",
+    "size_bytes": 218,
+    "source_id": "EV-RELEASE-1001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/schedule/events/EV-RELEASE-1001.json"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/schedule/2026-12-06/leave_shift_feed_b3056ba48ac72e2208020feaff6fce708c2eadd845c71377c157555df503bca0.csv",
+    "ingested_at": "2026-12-06T04:40:15.528541+00:00",
+    "sha256": "b3056ba48ac72e2208020feaff6fce708c2eadd845c71377c157555df503bca0",
+    "size_bytes": 1095,
+    "source_id": "leave_shift_feed",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/schedule/leave_shift_feed.csv"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-06/EMP-1001_bf50f75f82e5c1caa75dec5562b6e75fde7f5e923c2c7286cb8b19f05d1fd79e.md",
+    "ingested_at": "2026-12-06T04:40:15.530775+00:00",
+    "sha256": "bf50f75f82e5c1caa75dec5562b6e75fde7f5e923c2c7286cb8b19f05d1fd79e",
+    "size_bytes": 85,
+    "source_id": "EMP-1001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/kt_docs/EMP-1001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-06/EMP-2001_52fe445d5f304859d0755b22b7a1e9387165a4089e95d5e1fd0830e1a6863f09.md",
+    "ingested_at": "2026-12-06T04:40:15.532315+00:00",
+    "sha256": "52fe445d5f304859d0755b22b7a1e9387165a4089e95d5e1fd0830e1a6863f09",
+    "size_bytes": 85,
+    "source_id": "EMP-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/kt_docs/EMP-2001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-06/EMP-3001_2d52cef2931b3d62c0c46e4a2b4db7d329183b0a76513ea8e5db640569333799.md",
+    "ingested_at": "2026-12-06T04:40:15.533841+00:00",
+    "sha256": "2d52cef2931b3d62c0c46e4a2b4db7d329183b0a76513ea8e5db640569333799",
+    "size_bytes": 85,
+    "source_id": "EMP-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/kt_docs/EMP-3001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-06/EMP-1001_62569960f899496084c6eef600785f6a2e3190a59b1f1e888cf8db3d15b4ddad.md",
+    "ingested_at": "2026-12-06T04:40:15.535348+00:00",
+    "sha256": "62569960f899496084c6eef600785f6a2e3190a59b1f1e888cf8db3d15b4ddad",
+    "size_bytes": 84,
+    "source_id": "EMP-1001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/meeting_notes/EMP-1001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-06/EMP-2001_340f7738db41e4538df5572fff0104003a3cd0f6654567540abd3dbefdd28982.md",
+    "ingested_at": "2026-12-06T04:40:15.536704+00:00",
+    "sha256": "340f7738db41e4538df5572fff0104003a3cd0f6654567540abd3dbefdd28982",
+    "size_bytes": 84,
+    "source_id": "EMP-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/meeting_notes/EMP-2001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-06/EMP-3001_8edaabb8993644f9cf4eb7c279f62c4175f127a3213dc77c64d9bb8d72720df1.md",
+    "ingested_at": "2026-12-06T04:40:15.537929+00:00",
+    "sha256": "8edaabb8993644f9cf4eb7c279f62c4175f127a3213dc77c64d9bb8d72720df1",
+    "size_bytes": 84,
+    "source_id": "EMP-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/meeting_notes/EMP-3001.md"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-06/EMP-1001_6a6c1dd7c467d402e245531a86dcfeaaeb6b20209f2ffd993f3d4d8eae04e556.txt",
+    "ingested_at": "2026-12-06T04:40:15.545039+00:00",
+    "sha256": "6a6c1dd7c467d402e245531a86dcfeaaeb6b20209f2ffd993f3d4d8eae04e556",
+    "size_bytes": 87,
+    "source_id": "EMP-1001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/transcripts/EMP-1001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-06/EMP-2001_440f3798f2b7f85e150eb93addbb870808346f47503253a10fee82c26c26d3e2.txt",
+    "ingested_at": "2026-12-06T04:40:15.546197+00:00",
+    "sha256": "440f3798f2b7f85e150eb93addbb870808346f47503253a10fee82c26c26d3e2",
+    "size_bytes": 87,
+    "source_id": "EMP-2001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/transcripts/EMP-2001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/adhoc/2026-12-06/EMP-3001_8dea5d68b52edbfe40c71aa7dd778842624d82a32f4062b2cbdedf4e2dcfb1c9.txt",
+    "ingested_at": "2026-12-06T04:40:15.547413+00:00",
+    "sha256": "8dea5d68b52edbfe40c71aa7dd778842624d82a32f4062b2cbdedf4e2dcfb1c9",
+    "size_bytes": 87,
+    "source_id": "EMP-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/adhoc/transcripts/EMP-3001.txt"
+  },
+  {
+    "bronze_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/bronze/profiles/2026-12-06/POC-3001_c70b1ef3e84fa714a8e18bd6743e2730814e99ab579b075cc2d408c358499749.md",
+    "ingested_at": "2026-12-06T05:15:15.135989+00:00",
+    "sha256": "c70b1ef3e84fa714a8e18bd6743e2730814e99ab579b075cc2d408c358499749",
+    "size_bytes": 228,
+    "source_id": "POC-3001",
+    "source_path": "/Users/manikandant/Documents/AAS/Assignment_1/data/raw/profiles/poc_briefs/POC-3001.md"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "competency_matrix": {
+    "Communication": 2,
+    "Java": 4,
+    "System Design": 3
+  },
+  "effective_date": "2026-01-01",
+  "responsibilities": [
+    "Build Java services",
+    "Review production changes",
+    "Support service handoffs"
+  ],
+  "role_id": "JD-BACKEND",
+  "skills": [
+    {
+      "required_level": 4,
+      "skill": "Java"
+    },
+    {
+      "required_level": 4,
+      "skill": "Spring"
+    },
+    {
+      "required_level": 4,
+      "skill": "Testing"
+    }
+  ],
+  "version": "v3"
+}

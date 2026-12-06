@@ -1,0 +1,11 @@
+{
+  "employee_id": "EMP-9002",
+  "jd_version": "v3",
+  "join_date": "2026-01-01",
+  "journey": "onboarding",
+  "ratings": {
+    "Java": 3
+  },
+  "resume": "Aadhaar 2345 6789 0123 PAN ABCDE1234F phone 9876543210 email fake@example.test",
+  "verdict": "Proceed"
+}

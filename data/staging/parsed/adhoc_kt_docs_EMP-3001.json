@@ -1,0 +1,30 @@
+[
+  {
+    "confidence": 0.8,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "Kafka consumer offsets must be monitored.",
+    "item_type": "responsibility",
+    "relation": "new_unsaid",
+    "source_id": "EMP-3001",
+    "span": {
+      "end": 84,
+      "start": 43
+    },
+    "text": "Kafka consumer offsets must be monitored."
+  },
+  {
+    "confidence": 0.95,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "Kafka",
+    "item_type": "skill_or_tool",
+    "relation": "new_unsaid",
+    "source_id": "EMP-3001",
+    "span": {
+      "end": 84,
+      "start": 43
+    },
+    "text": "Kafka consumer offsets must be monitored."
+  }
+]

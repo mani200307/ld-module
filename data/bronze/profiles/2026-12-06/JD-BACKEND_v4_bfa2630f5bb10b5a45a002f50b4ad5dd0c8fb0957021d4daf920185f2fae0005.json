@@ -1,0 +1,25 @@
+{
+  "competency_matrix": {
+    "Communication": 2,
+    "Java": 4,
+    "System Design": 5
+  },
+  "effective_date": "2027-01-01",
+  "responsibilities": [
+    "Build Java services",
+    "Review production changes",
+    "Support service handoffs"
+  ],
+  "role_id": "JD-BACKEND",
+  "skills": [
+    {
+      "required_level": 5,
+      "skill": "QuantumMesh"
+    },
+    {
+      "required_level": 4,
+      "skill": "KappaStream"
+    }
+  ],
+  "version": "v4"
+}

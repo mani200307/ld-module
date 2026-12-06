@@ -1,0 +1,19 @@
+{
+  "employee_id": "EMP-2001",
+  "improvement_areas": [
+    {
+      "severity": 2,
+      "skill": "automated testing"
+    }
+  ],
+  "observed_at": "2026-11-20",
+  "positives": [
+    "debugging",
+    "team collaboration"
+  ],
+  "ratings": {
+    "Java": 4,
+    "Testing": 3
+  },
+  "verdict": "Proceed"
+}

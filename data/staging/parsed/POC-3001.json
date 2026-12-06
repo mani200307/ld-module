@@ -1,0 +1,128 @@
+[
+  {
+    "confidence": 0.8,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "EMP-3001 will build a four-week Java service using Kafka,",
+    "item_type": "responsibility",
+    "relation": "new_unsaid",
+    "source_id": "POC-3001",
+    "span": {
+      "end": 93,
+      "start": 36
+    },
+    "text": "EMP-3001 will build a four-week Java service using Kafka,"
+  },
+  {
+    "confidence": 0.95,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "Java",
+    "item_type": "skill_or_tool",
+    "relation": "new_unsaid",
+    "source_id": "POC-3001",
+    "span": {
+      "end": 93,
+      "start": 36
+    },
+    "text": "EMP-3001 will build a four-week Java service using Kafka,"
+  },
+  {
+    "confidence": 0.95,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "Kafka",
+    "item_type": "skill_or_tool",
+    "relation": "new_unsaid",
+    "source_id": "POC-3001",
+    "span": {
+      "end": 93,
+      "start": 36
+    },
+    "text": "EMP-3001 will build a four-week Java service using Kafka,"
+  },
+  {
+    "confidence": 0.8,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "schema registry,",
+    "item_type": "responsibility",
+    "relation": "new_unsaid",
+    "source_id": "POC-3001",
+    "span": {
+      "end": 110,
+      "start": 94
+    },
+    "text": "schema registry,"
+  },
+  {
+    "confidence": 0.8,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "consumer groups,",
+    "item_type": "responsibility",
+    "relation": "new_unsaid",
+    "source_id": "POC-3001",
+    "span": {
+      "end": 127,
+      "start": 111
+    },
+    "text": "consumer groups,"
+  },
+  {
+    "confidence": 0.8,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "and observability.",
+    "item_type": "responsibility",
+    "relation": "new_unsaid",
+    "source_id": "POC-3001",
+    "span": {
+      "end": 146,
+      "start": 128
+    },
+    "text": "and observability."
+  },
+  {
+    "confidence": 0.95,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "Observability",
+    "item_type": "skill_or_tool",
+    "relation": "new_unsaid",
+    "source_id": "POC-3001",
+    "span": {
+      "end": 146,
+      "start": 128
+    },
+    "text": "and observability."
+  },
+  {
+    "confidence": 0.8,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "Demo is 2027-01-15.",
+    "item_type": "responsibility",
+    "relation": "new_unsaid",
+    "source_id": "POC-3001",
+    "span": {
+      "end": 166,
+      "start": 147
+    },
+    "text": "Demo is 2027-01-15."
+  },
+  {
+    "confidence": 0.8,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "Deliver a working event replay and explain failure recovery.",
+    "item_type": "responsibility",
+    "relation": "new_unsaid",
+    "source_id": "POC-3001",
+    "span": {
+      "end": 227,
+      "start": 167
+    },
+    "text": "Deliver a working event replay and explain failure recovery."
+  }
+]

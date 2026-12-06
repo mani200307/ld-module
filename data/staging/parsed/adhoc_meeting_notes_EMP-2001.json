@@ -1,0 +1,16 @@
+[
+  {
+    "confidence": 0.8,
+    "doc_version": "v1",
+    "extractor_version": "rules-v1",
+    "item": "The demo should include replay and recovery.",
+    "item_type": "responsibility",
+    "relation": "new_unsaid",
+    "source_id": "EMP-2001",
+    "span": {
+      "end": 83,
+      "start": 39
+    },
+    "text": "The demo should include replay and recovery."
+  }
+]
